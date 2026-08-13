@@ -1,0 +1,2176 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-08-12T15:36:01.233872+00:00",
+  "source": "/share/data.tar.gz",
+  "archive_sha256": "22f7187e659702653ad56efeb63c11250861837042eb3c0dcc14b8c3d08d2c30",
+  "count": 197,
+  "games": [
+    {
+      "source_path": "data/user/g10.txt",
+      "file": "opponent_games/public/map_1/public_g10.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "1ed1d8686f65032cc80e27bbf9b5fbf5f4a8fd5e53c88a410ee95be51eb3251d"
+    },
+    {
+      "source_path": "data/user/g100.txt",
+      "file": "opponent_games/public/map_1/public_g100.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "c79e051de9fa646842fd95093e408bd08588ed1c497b930a3d8a53e114059309"
+    },
+    {
+      "source_path": "data/user/g101.txt",
+      "file": "opponent_games/public/map_1/public_g101.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "bc255b6d4133a973f9a7063b1cfccc4958e816171eaa2ecf749d1456ac4b04b0"
+    },
+    {
+      "source_path": "data/user/g102.txt",
+      "file": "opponent_games/public/map_1/public_g102.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "4dedf7ea9276cc2486f13ee65e6d0b4dbd8f00f97e5be5e7cc48136d0f41d32a"
+    },
+    {
+      "source_path": "data/user/g103.txt",
+      "file": "opponent_games/public/map_1/public_g103.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "bfd1b4c2b83ea065d1605205895191d1f4ebe2701dd43576db3a14b7c5305831"
+    },
+    {
+      "source_path": "data/user/g104.txt",
+      "file": "opponent_games/public/map_1/public_g104.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "7362502609e40876ab3cdda9d325ed3e1b270be0b9977ad3fcc987f2060800c5"
+    },
+    {
+      "source_path": "data/user/g105.txt",
+      "file": "opponent_games/public/map_1/public_g105.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "5a8ce3e919fdeae1df96f6455d07e24090a97546abea9e5c5e10e858d3ab29a1"
+    },
+    {
+      "source_path": "data/user/g106.txt",
+      "file": "opponent_games/public/map_1/public_g106.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "f393b6b803aeb2cd56cd779bc8c39c1ec598210a04de658d8861960dfb23d5d1"
+    },
+    {
+      "source_path": "data/user/g107.txt",
+      "file": "opponent_games/public/map_1/public_g107.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "37e57f557692624d7f18c045bf7ff35eae3feeb66db46dd46548ff7f9272dfed"
+    },
+    {
+      "source_path": "data/user/g108.txt",
+      "file": "opponent_games/public/map_1/public_g108.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "ec9a1f6cf0f7c69e12f3f6f71d911569e88bf4c51e8d4bf66b90f883cbaf6d94"
+    },
+    {
+      "source_path": "data/user/g109.txt",
+      "file": "opponent_games/public/map_1/public_g109.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "2c34442d43fb4547c5df9aa156104defb26c1d83b242ff152c81143b075caa4f"
+    },
+    {
+      "source_path": "data/user/g11.txt",
+      "file": "opponent_games/public/map_1/public_g11.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "2afb0cfc0c9d6a2b4c2a2b1f4476d315f7ac6e0f7a2f5452fbaf23e7afd96b21"
+    },
+    {
+      "source_path": "data/user/g110.txt",
+      "file": "opponent_games/public/map_1/public_g110.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "a12e7680448e40fd803e5eeb16cfca4ddabb278b9f8744c6cd7dc030cd1b6fd2"
+    },
+    {
+      "source_path": "data/user/g111.txt",
+      "file": "opponent_games/public/map_1/public_g111.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "4853672d5cc3f05b04df83cf2293d7c95a41dbc270293823ea290edfb9622f4c"
+    },
+    {
+      "source_path": "data/user/g112.txt",
+      "file": "opponent_games/public/map_1/public_g112.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "a429d39a5737aa2e5e4295773202ff7359a6df0986718be0b4682846337ab75c"
+    },
+    {
+      "source_path": "data/user/g113.txt",
+      "file": "opponent_games/public/map_1/public_g113.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "eb196bf049d28e615bd51cdc4073adb8287ee60ba4b5f2a222b402696ba4b6c7"
+    },
+    {
+      "source_path": "data/user/g114.txt",
+      "file": "opponent_games/public/map_1/public_g114.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "c772fa368a44f6955fb2c25cd94e7274cb13cc97564d4bb95aa702887769990f"
+    },
+    {
+      "source_path": "data/user/g115.txt",
+      "file": "opponent_games/public/map_1/public_g115.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "cd42a313e7d1567e86ffb1f35a8fde7a13bf604447d0f5edec4e991ecfbd071a"
+    },
+    {
+      "source_path": "data/user/g116.txt",
+      "file": "opponent_games/public/map_1/public_g116.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "2406fb6126eef2f8f36a330166cba3bb638e0e65af87f4fc667a823b312d5687"
+    },
+    {
+      "source_path": "data/user/g117.txt",
+      "file": "opponent_games/public/map_1/public_g117.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "aef67bccd7e8c571afec7a899ff42e47f4babddc43d26da0f3b8622060c5c094"
+    },
+    {
+      "source_path": "data/user/g118.txt",
+      "file": "opponent_games/public/map_1/public_g118.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "f300e10541187329934379ecd9bc28ec471b6328083cf5becfe5a6d2ea13626b"
+    },
+    {
+      "source_path": "data/user/g119.txt",
+      "file": "opponent_games/public/map_1/public_g119.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "46b5959ff6f03731a752f5f24cdeefd37985513549ee3323b2c96fc4cd43c632"
+    },
+    {
+      "source_path": "data/user/g12.txt",
+      "file": "opponent_games/public/map_1/public_g12.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "c4a9fb472185f7fcd0be127b56f8e434f6a7969745cacab4a3bb57fc2de3ff5e"
+    },
+    {
+      "source_path": "data/user/g120.txt",
+      "file": "opponent_games/public/map_1/public_g120.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "031031c5373f7cd0193bde9256e23bc58998421964bec921ecda6b93c0f11448"
+    },
+    {
+      "source_path": "data/user/g121.txt",
+      "file": "opponent_games/public/map_1/public_g121.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "80568ee7c962f45837d2cfce37004e9d2dd8fbb405137523f5713db7ae8d2c2e"
+    },
+    {
+      "source_path": "data/user/g122.txt",
+      "file": "opponent_games/public/map_1/public_g122.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "e04c6cdc87a3b0d9dcc7ebd4d31d31b499dd89b6ae63390ba6107cb28112a913"
+    },
+    {
+      "source_path": "data/user/g123.txt",
+      "file": "opponent_games/public/map_1/public_g123.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "9eec2a2a3c1437c3285c0869328425ff8bf182bf78b0e47143e4484d3402fe08"
+    },
+    {
+      "source_path": "data/user/g124.txt",
+      "file": "opponent_games/public/map_1/public_g124.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "5de91660fec60a9bc6bff8fbf5bda1d865cfb2078dccd24cf4368ec968a533b0"
+    },
+    {
+      "source_path": "data/user/g125.txt",
+      "file": "opponent_games/public/map_1/public_g125.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "c19d2ffe0f6e094aeb8e4e0023bc23d414b9442a596513ab50fa132f2f4cea21"
+    },
+    {
+      "source_path": "data/user/g126.txt",
+      "file": "opponent_games/public/map_1/public_g126.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "b296bb320e936f8522e66dde549398991e8891b380a016cadcf72a62de75850b"
+    },
+    {
+      "source_path": "data/user/g127.txt",
+      "file": "opponent_games/public/map_1/public_g127.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "21924dce7526277915dc071b706221a0b23ccf7efa6cf15d827b208307414dcd"
+    },
+    {
+      "source_path": "data/user/g128.txt",
+      "file": "opponent_games/public/map_1/public_g128.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "09e2df637ae7a89b21da9b17af44463fc5704fd9b9ff5870b95e642516d7faa4"
+    },
+    {
+      "source_path": "data/user/g129.txt",
+      "file": "opponent_games/public/map_1/public_g129.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "47c658f011d2f6c1c166c5a91cfba557116aee0862e5bcff557043c67dd8d6bd"
+    },
+    {
+      "source_path": "data/user/g13.txt",
+      "file": "opponent_games/public/map_1/public_g13.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "f533493c0dfc50c6c81b0c86755d30aa48c04d5c4062c8678338f128e3721a2d"
+    },
+    {
+      "source_path": "data/user/g130.txt",
+      "file": "opponent_games/public/map_1/public_g130.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "46667440c69273336423dc30a95cda7ecfb8cca5c5d78a95c9703259103d3bab"
+    },
+    {
+      "source_path": "data/user/g131.txt",
+      "file": "opponent_games/public/map_1/public_g131.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "906510e58f7f8be0c6790494d35a2d5196bc8425a064be2baffdbc13ce55d983"
+    },
+    {
+      "source_path": "data/user/g132.txt",
+      "file": "opponent_games/public/map_1/public_g132.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "da7f9b8afb6c1fa2d3b0ddeafb7240ad7e5837c0e649cfd4987d78a303d7fa70"
+    },
+    {
+      "source_path": "data/user/g133.txt",
+      "file": "opponent_games/public/map_1/public_g133.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "b47de12f059613ed4ef5e7308844033394cd50a3a2f7705b24f22a21dc0f9d65"
+    },
+    {
+      "source_path": "data/user/g134.txt",
+      "file": "opponent_games/public/map_1/public_g134.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "8f610558ede11a9bf6adeeb7804944475b4825226d2cc0e7782480b20cc6e2d2"
+    },
+    {
+      "source_path": "data/user/g135.txt",
+      "file": "opponent_games/public/map_1/public_g135.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "c6d5bfcc73f76f3951f8b4730a278d1dcc7ea8e7da6ddbf436fbac5d222fee5f"
+    },
+    {
+      "source_path": "data/user/g136.txt",
+      "file": "opponent_games/public/map_1/public_g136.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "862bfcf803c7431d2d6b176b2b26c553b8812fe2f28abb1293eb23c85e6cbacb"
+    },
+    {
+      "source_path": "data/user/g137.txt",
+      "file": "opponent_games/public/map_1/public_g137.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "f1fbd9ac4eb9a0db68bb9cfdd515f2069e06c2b910e2b419d87a215c3734d3e8"
+    },
+    {
+      "source_path": "data/user/g138.txt",
+      "file": "opponent_games/public/map_1/public_g138.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "75d1a7c931d4796e545d5cbb42a5550628e4d4f1802bd487749cc30ad3059a1e"
+    },
+    {
+      "source_path": "data/user/g139.txt",
+      "file": "opponent_games/public/map_1/public_g139.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "8f796d6874bf0fc6f04af987a97ec5399bb35415479cb282e3b819940c37673f"
+    },
+    {
+      "source_path": "data/user/g14.txt",
+      "file": "opponent_games/public/map_1/public_g14.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "fc57db088991d402b854b74d80fbc48a5585077f02959583d8e0f41018f69ccc"
+    },
+    {
+      "source_path": "data/user/g140.txt",
+      "file": "opponent_games/public/map_1/public_g140.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "b7d44e7f4772f829d895382b7b70c8d7bf0bb2c281369f1f35fabda827ee5e6c"
+    },
+    {
+      "source_path": "data/user/g141.txt",
+      "file": "opponent_games/public/map_1/public_g141.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "b8e78f451ea489d002bbc50ffa3e95e324109a3db677c456af223966576140dc"
+    },
+    {
+      "source_path": "data/user/g142.txt",
+      "file": "opponent_games/public/map_1/public_g142.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "04ef2d395c606662952fb7a9e55892ee6a34385f3ee71438db38d7dbeab9b1e8"
+    },
+    {
+      "source_path": "data/user/g143.txt",
+      "file": "opponent_games/public/map_1/public_g143.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "9785eedbe289e4e264da0641184da8e6ab88e3f555445e086f9b9dbe4d1467a9"
+    },
+    {
+      "source_path": "data/user/g144.txt",
+      "file": "opponent_games/public/map_1/public_g144.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "61a729f51574e5668a24832c4893458fcc919503efac8abfca87543a7adbe602"
+    },
+    {
+      "source_path": "data/user/g145.txt",
+      "file": "opponent_games/public/map_1/public_g145.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "01fb38c21f26454183927ac4c9e16afe34d2f6f2ef83e470017d1ffeb519c879"
+    },
+    {
+      "source_path": "data/user/g146.txt",
+      "file": "opponent_games/public/map_1/public_g146.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "1d7b8a4811ea4f322819a27451552d1328c88defa5662d854f7daa1d481a39c5"
+    },
+    {
+      "source_path": "data/user/g147.txt",
+      "file": "opponent_games/public/map_1/public_g147.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "251eeb34c04f278fa36736e878841849b7221e4941bf0e99763b004ebbe72ede"
+    },
+    {
+      "source_path": "data/user/g148.txt",
+      "file": "opponent_games/public/map_1/public_g148.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "387ddfc40ab88dc3a3a48bbb808465c5c55b3579b198bb783eee607aed482522"
+    },
+    {
+      "source_path": "data/user/g149.txt",
+      "file": "opponent_games/public/map_1/public_g149.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "deb0c29d4e8db532cf123473057aae11d5ccd6c1506b4978e22ae1d43f6d7a01"
+    },
+    {
+      "source_path": "data/user/g15.txt",
+      "file": "opponent_games/public/map_1/public_g15.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "ada459bd95503312a437e0abe221fd39a9cab6b8e04d005a75c535ab1645c931"
+    },
+    {
+      "source_path": "data/user/g150.txt",
+      "file": "opponent_games/public/map_1/public_g150.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "35d94a70da32838ca56d96f8b9081d776a1054ea21a9e691ac37acfbe6548471"
+    },
+    {
+      "source_path": "data/user/g151.txt",
+      "file": "opponent_games/public/map_1/public_g151.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "fa62310546e18665a2d27c5b78b7b132672c424088bf6f523ce7e17b63462b68"
+    },
+    {
+      "source_path": "data/user/g152.txt",
+      "file": "opponent_games/public/map_1/public_g152.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "42f03e857281700fa0933daf788edb031b67b0663f8e8d1e348a278b3b0eb6d6"
+    },
+    {
+      "source_path": "data/user/g153.txt",
+      "file": "opponent_games/public/map_1/public_g153.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "743cb53bfb5b0185a168e722e2feca9b5697fe580cf0d4f341f6cb030e5f2b1c"
+    },
+    {
+      "source_path": "data/user/g154.txt",
+      "file": "opponent_games/public/map_1/public_g154.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "9861b2e21d4307962268e8b8975a3827e11dfab9f0ea0182e7b38758ad7f0c1c"
+    },
+    {
+      "source_path": "data/user/g155.txt",
+      "file": "opponent_games/public/map_1/public_g155.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "22284ce5fa397979fdee1af8f386738ae480f3340ab1d5da1a41790cdc712353"
+    },
+    {
+      "source_path": "data/user/g156.txt",
+      "file": "opponent_games/public/map_1/public_g156.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "a35a7cdb69ca0cabc49451cc04326ba158d388b7faaaeef00b6fca481127c41e"
+    },
+    {
+      "source_path": "data/user/g157.txt",
+      "file": "opponent_games/public/map_1/public_g157.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "8a854e8ebc71f1faed596b138275dd5c9f550358ebe43d19d06a5ab8c333eca6"
+    },
+    {
+      "source_path": "data/user/g158.txt",
+      "file": "opponent_games/public/map_1/public_g158.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "a2c930b2ed22e363ee9614055d3956ee336753107512e3540fe9ec4517f07755"
+    },
+    {
+      "source_path": "data/user/g159.txt",
+      "file": "opponent_games/public/map_1/public_g159.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "26e0b489147f8dce483c85ce9968972aaee2408b3d89fa4218b3f449bf9d2909"
+    },
+    {
+      "source_path": "data/user/g16.txt",
+      "file": "opponent_games/public/map_1/public_g16.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "9ed726bd062d6621ff55dc0a1cd47bf22ae234942daf9b1e989a8ea56b30307f"
+    },
+    {
+      "source_path": "data/user/g160.txt",
+      "file": "opponent_games/public/map_1/public_g160.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "c52d593e2f04f68957890ab76e1ac18e149edad0803fa7f9ee89f597ae1fec6e"
+    },
+    {
+      "source_path": "data/user/g161.txt",
+      "file": "opponent_games/public/map_1/public_g161.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "b037a59ee38e89d545d8e4d20a8e66f4e2bf372b77e56568d45bf071854b78ce"
+    },
+    {
+      "source_path": "data/user/g162.txt",
+      "file": "opponent_games/public/map_1/public_g162.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "e1c04a15d6b0fe954904c6752f76c690a7b862b86b0e75ea585d3cdcc93e4fe6"
+    },
+    {
+      "source_path": "data/user/g163.txt",
+      "file": "opponent_games/public/map_1/public_g163.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "710d38d54120fc693db4e1394cbe72faca2038f2c880d161fda1c39209dba92b"
+    },
+    {
+      "source_path": "data/user/g164.txt",
+      "file": "opponent_games/public/map_1/public_g164.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "dbcdec0ad3243579b96bf520b930f9cbeaf74c8e587941429a32e711c9cb8b87"
+    },
+    {
+      "source_path": "data/user/g165.txt",
+      "file": "opponent_games/public/map_1/public_g165.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "c1832413d467fe4ec58f8e9df579f7620369def846d0c239f6b834a12db0de24"
+    },
+    {
+      "source_path": "data/user/g166.txt",
+      "file": "opponent_games/public/map_1/public_g166.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "66e45d568923657de256cd698cb8ea8ddd3c609953f1948bc9a350207e776cc5"
+    },
+    {
+      "source_path": "data/user/g167.txt",
+      "file": "opponent_games/public/map_1/public_g167.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "e2ebc43d3c48097bd004c0936606173b81b39b25a825b3a1689539d12f637a2c"
+    },
+    {
+      "source_path": "data/user/g168.txt",
+      "file": "opponent_games/public/map_1/public_g168.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "8e51095540f47d4491a11f42d3af9548e65f526eca0cebb178bfaaf08c995a6e"
+    },
+    {
+      "source_path": "data/user/g169.txt",
+      "file": "opponent_games/public/map_1/public_g169.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "054e6b2504679844f64b21e34636b0f2df6421ac9d573dd62a1fc652d550d100"
+    },
+    {
+      "source_path": "data/user/g17.txt",
+      "file": "opponent_games/public/map_1/public_g17.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "b5e5f8f29c47995173494feb72a88658f2f2c0c102f1cbdce8c91c6ae3bc1208"
+    },
+    {
+      "source_path": "data/user/g170.txt",
+      "file": "opponent_games/public/map_1/public_g170.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "040973d5914f8c434920634924bea9cb1627f18dd2e67127928c09d417728d0d"
+    },
+    {
+      "source_path": "data/user/g171.txt",
+      "file": "opponent_games/public/map_1/public_g171.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "e2a3c72b12e2f75d73798c90aabab4a263382fd9923fcb12649f6a439e5f1fb0"
+    },
+    {
+      "source_path": "data/user/g172.txt",
+      "file": "opponent_games/public/map_1/public_g172.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "53adde4d75d1a2833e48a303113d6527e978a4e3d73beca2713a31eb9470142b"
+    },
+    {
+      "source_path": "data/user/g173.txt",
+      "file": "opponent_games/public/map_1/public_g173.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "15c1cfd89ee4c053a12d7a1d2c7294b88c98e718a560445b42af2d4118ca69b2"
+    },
+    {
+      "source_path": "data/user/g174.txt",
+      "file": "opponent_games/public/map_1/public_g174.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "d77c0361d1149cbe43fc90b9f9191e7b1c9bca5104586fa4622d7dd37b5c7b37"
+    },
+    {
+      "source_path": "data/user/g175.txt",
+      "file": "opponent_games/public/map_1/public_g175.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "62c0f668f86af3261fccff536d983e9614a031812eefa3c392d5b4ea215291d2"
+    },
+    {
+      "source_path": "data/user/g176.txt",
+      "file": "opponent_games/public/map_1/public_g176.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "d14dcc0ab70f548e69cc8e9fa00743c935832d6b0558c11ef2a1e7097f9b8177"
+    },
+    {
+      "source_path": "data/user/g177.txt",
+      "file": "opponent_games/public/map_1/public_g177.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "5ecccd0bcd5c9c8f1474600f047481bf1eb247df3097a7244322c473869f7721"
+    },
+    {
+      "source_path": "data/user/g178.txt",
+      "file": "opponent_games/public/map_1/public_g178.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "1c012e3f9a99c4a90bd0a7209c48aa6393b149bad0d14b5df6d7f9cf60e65ce7"
+    },
+    {
+      "source_path": "data/user/g179.txt",
+      "file": "opponent_games/public/map_1/public_g179.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "662c258861e0dd32c1dbf4dd33fc2b7293889a56416f3a4bfa9ecc6936657134"
+    },
+    {
+      "source_path": "data/user/g18.txt",
+      "file": "opponent_games/public/map_1/public_g18.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "0297134b62778e9fbd6ecf099802b74ec67f579392be3bb364600264af33d185"
+    },
+    {
+      "source_path": "data/user/g180.txt",
+      "file": "opponent_games/public/map_1/public_g180.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "dc64dcab8b8044eb1201bc5e1eaf3db9fb9529f5b641ff4ff64e6dda6f4971ec"
+    },
+    {
+      "source_path": "data/user/g181.txt",
+      "file": "opponent_games/public/map_1/public_g181.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "c6ec686a1212eb052dc23eaed154047de97242fbd9f59e4e0416607c1924e032"
+    },
+    {
+      "source_path": "data/user/g182.txt",
+      "file": "opponent_games/public/map_1/public_g182.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "856bcf94505ce1915dfa2f101bd3bdcf9a0fe3d7dc2d82d713a3184766061da6"
+    },
+    {
+      "source_path": "data/user/g183.txt",
+      "file": "opponent_games/public/map_1/public_g183.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "31738d395ddc83b8b47bc7824dae17784485f86c61998d0ac4cdca34bc8b732e"
+    },
+    {
+      "source_path": "data/user/g184.txt",
+      "file": "opponent_games/public/map_1/public_g184.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "337ea789bbd9e6a017d2487799abe89e90b4a181f7d1d0d294b186c86c6c8977"
+    },
+    {
+      "source_path": "data/user/g185.txt",
+      "file": "opponent_games/public/map_1/public_g185.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "4916e9d52d47f028b92cfcbf6c21038dce904cbc0434869ef0a4b6576cb579f2"
+    },
+    {
+      "source_path": "data/user/g186.txt",
+      "file": "opponent_games/public/map_1/public_g186.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "c5cffd85d90264962988b867d44a88e5e9a1b7275dd237fdf91b635a1b4b5ca8"
+    },
+    {
+      "source_path": "data/user/g187.txt",
+      "file": "opponent_games/public/map_1/public_g187.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "cff09f097a53445bb3d71a85ae3aff7408417682df95726e2b8df88d2067cf78"
+    },
+    {
+      "source_path": "data/user/g188.txt",
+      "file": "opponent_games/public/map_1/public_g188.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "35451dba02df13dc218d52da794fbf5559d7f04fcad936b47de1b50fd7d379e8"
+    },
+    {
+      "source_path": "data/user/g189.txt",
+      "file": "opponent_games/public/map_1/public_g189.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "17df7e29d0ebf5472e513138b0e0f91c9484b7efc3f4112005e3738df5ee5348"
+    },
+    {
+      "source_path": "data/user/g19.txt",
+      "file": "opponent_games/public/map_1/public_g19.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "2fdff99935c8c0ab089ef9c578b25a42a557afa145efb54a5c6d445d8d280dff"
+    },
+    {
+      "source_path": "data/user/g190.txt",
+      "file": "opponent_games/public/map_1/public_g190.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "ad69e98833385684ea59b023362d4e498aa4b755a95c7cba97b7be9aef07cc66"
+    },
+    {
+      "source_path": "data/user/g191.txt",
+      "file": "opponent_games/public/map_1/public_g191.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "69124b01b0b57c95a3bfcccb8c32f1680e3be922ef9a98a17b94e21d16664c5f"
+    },
+    {
+      "source_path": "data/user/g192.txt",
+      "file": "opponent_games/public/map_1/public_g192.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "004d0c5b4dea977fe0efd44d950e96c05038572fa8b1aa37f123ad229a8209f3"
+    },
+    {
+      "source_path": "data/user/g193.txt",
+      "file": "opponent_games/public/map_1/public_g193.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "e8cbb92986dbf675b15c6775f9b39006b92b6cd8a5a117b4887d93eba386d11b"
+    },
+    {
+      "source_path": "data/user/g194.txt",
+      "file": "opponent_games/public/map_1/public_g194.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "5bb2688ba61712f703aa5f78782040db57cf3de6b6e990b763db1c13c0a7ff81"
+    },
+    {
+      "source_path": "data/user/g195.txt",
+      "file": "opponent_games/public/map_1/public_g195.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "d73ea070719590bb7a82f22c4ae32c26161b64d44a2608561905a716ba881f81"
+    },
+    {
+      "source_path": "data/user/g196.txt",
+      "file": "opponent_games/public/map_1/public_g196.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "740a0e9371338d6d624372f8b945cef0e13eb6c0817f58487bf0c17f3f0e90b8"
+    },
+    {
+      "source_path": "data/user/g197.txt",
+      "file": "opponent_games/public/map_1/public_g197.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "fc0851ca85ba9be8032babd2d2f1eedf3e742bfc08a927e285d5718ff3b02c94"
+    },
+    {
+      "source_path": "data/user/g198.txt",
+      "file": "opponent_games/public/map_1/public_g198.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "8fe07455200b8e8bdd22109dd857f99f04b86e624e508040ccdae656d38bc8c1"
+    },
+    {
+      "source_path": "data/user/g199.txt",
+      "file": "opponent_games/public/map_1/public_g199.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "9feffeeff28bef330b1c09406069e9ac09cadf578ef99ef67c2f5b6aca124755"
+    },
+    {
+      "source_path": "data/user/g20.txt",
+      "file": "opponent_games/public/map_1/public_g20.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "cdab67f8d96db8aca652169538caf35353fd575a86574c3dca90111180440ceb"
+    },
+    {
+      "source_path": "data/user/g21.txt",
+      "file": "opponent_games/public/map_1/public_g21.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "0de5c466e7eb690b873a0d12e829baec64f704a4ebe3904a856795f0883584ee"
+    },
+    {
+      "source_path": "data/user/g22.txt",
+      "file": "opponent_games/public/map_1/public_g22.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "129407d6e018b1bbf8db33859d6f824cc75f488c867a533fc52d9f54bf0d432a"
+    },
+    {
+      "source_path": "data/user/g23.txt",
+      "file": "opponent_games/public/map_1/public_g23.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "45b4d67dc0341e207cb8bfbfbb6e9e409a5eb8b7e1a2f48aab1346b8e5290fab"
+    },
+    {
+      "source_path": "data/user/g24.txt",
+      "file": "opponent_games/public/map_1/public_g24.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "4a26e9ca435ed65592a5df03fab0eff8bb4c0f54d5e2b7fa15ac314f44195f0e"
+    },
+    {
+      "source_path": "data/user/g25.txt",
+      "file": "opponent_games/public/map_1/public_g25.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "8d51e68e3a5d10fcadb28b48e7d15cb24b19fe0f15b9028e96344051ebd44688"
+    },
+    {
+      "source_path": "data/user/g26.txt",
+      "file": "opponent_games/public/map_1/public_g26.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "b1ee00a4a19f5de27d8817e507e6d717f1116e6bcf120f969bfb5995c944af57"
+    },
+    {
+      "source_path": "data/user/g27.txt",
+      "file": "opponent_games/public/map_1/public_g27.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "7acb08bf5ec0a01cfb4e5c42b6442d029bb082678d1ddb5f95e594444015c376"
+    },
+    {
+      "source_path": "data/user/g28.txt",
+      "file": "opponent_games/public/map_1/public_g28.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "95de2a0ebe2d8796867d9067288d22703269e5ed7bbc1aee563a1b9bb083ae00"
+    },
+    {
+      "source_path": "data/user/g29.txt",
+      "file": "opponent_games/public/map_1/public_g29.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "618b6514d8709dc2159e6a59dcdd63af0f0fb66e96df1b9a86c0cc2a9744de3e"
+    },
+    {
+      "source_path": "data/user/g3.txt",
+      "file": "opponent_games/public/map_1/public_g3.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "543db7c9cd79cc65ab58dd56fc3ddff5a563cd5efcd14c0b6d3175fb3d1a9e11"
+    },
+    {
+      "source_path": "data/user/g30.txt",
+      "file": "opponent_games/public/map_1/public_g30.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "4e761f62d9074021bf41b5a1568e145d6fc8b0ddd738caaa8c381d075a70653d"
+    },
+    {
+      "source_path": "data/user/g31.txt",
+      "file": "opponent_games/public/map_1/public_g31.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "4f8c3b8327cf71100b9d363c55523266143a705f32c1f43c770da6ceadb65dc3"
+    },
+    {
+      "source_path": "data/user/g32.txt",
+      "file": "opponent_games/public/map_1/public_g32.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "6ce91b7044ee1963b59c36e843a7c067d979caa9af9076a061d9e908a36f1100"
+    },
+    {
+      "source_path": "data/user/g33.txt",
+      "file": "opponent_games/public/map_1/public_g33.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "5d5a9bd1f8caf41447cb29337a2ee7fa595797c42d0c3f0ae29e59041b463f32"
+    },
+    {
+      "source_path": "data/user/g34.txt",
+      "file": "opponent_games/public/map_1/public_g34.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "893472dafe874062837ffde87e5d67ab8d2e97c2b87982192ac18a4a66efb969"
+    },
+    {
+      "source_path": "data/user/g35.txt",
+      "file": "opponent_games/public/map_1/public_g35.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "1048bdf1599ccd4f9d7300565c5a7caa32eae4b4406e1a577f931b887e23f7ea"
+    },
+    {
+      "source_path": "data/user/g36.txt",
+      "file": "opponent_games/public/map_1/public_g36.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "8f7c7d933bedd40134c8e28596283b24e6b600e9386279b023e1522ebb6fabbd"
+    },
+    {
+      "source_path": "data/user/g37.txt",
+      "file": "opponent_games/public/map_1/public_g37.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "c0bfdab9caded80a685f9fa0a859b77a9ace1233a0e312baa49fa6781ac3cf0f"
+    },
+    {
+      "source_path": "data/user/g38.txt",
+      "file": "opponent_games/public/map_1/public_g38.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "0ce2fd650821495f6874d454b83793b985422f84e2a18325f49c38ffa53102cf"
+    },
+    {
+      "source_path": "data/user/g39.txt",
+      "file": "opponent_games/public/map_1/public_g39.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "c2875933d923a59e000b32bf2b1cf2f4f025bd9265745cebbfdf06f513ab8c4a"
+    },
+    {
+      "source_path": "data/user/g4.txt",
+      "file": "opponent_games/public/map_1/public_g4.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "5a10890000a3a0c389c84363dbde49bfc84f18392fee53c1be85665e6f31a971"
+    },
+    {
+      "source_path": "data/user/g40.txt",
+      "file": "opponent_games/public/map_1/public_g40.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "beca841fc3a380b1297ac13c800ad895596e1b30b5cfa1f88d79d83316835dc1"
+    },
+    {
+      "source_path": "data/user/g41.txt",
+      "file": "opponent_games/public/map_1/public_g41.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "27257f149af7c7bb3788f9f94c7c846e52e5eba0f530028976b7aee128f7c76f"
+    },
+    {
+      "source_path": "data/user/g42.txt",
+      "file": "opponent_games/public/map_1/public_g42.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "cc2e69fa96b17d5474ae3b07ae1326214824e21c41fea82a9a90bb478f6062b3"
+    },
+    {
+      "source_path": "data/user/g43.txt",
+      "file": "opponent_games/public/map_1/public_g43.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "2b7fc6b8fb54be973afe65ebd1786d4db77fce133fdfe63ded4569d96b3103bc"
+    },
+    {
+      "source_path": "data/user/g44.txt",
+      "file": "opponent_games/public/map_1/public_g44.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "d831ab764c3b24f118b7db0cca4cf5a06daaf0dfd4c7b8d153a9e8bade567e4e"
+    },
+    {
+      "source_path": "data/user/g45.txt",
+      "file": "opponent_games/public/map_1/public_g45.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "ee5148ff7d6ac5b9fc966a7073d2f24a2664f05d3884ec57103c79c185ba1a69"
+    },
+    {
+      "source_path": "data/user/g46.txt",
+      "file": "opponent_games/public/map_1/public_g46.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "4329ce02dfc87cd6e76dbfc012be90a6b174a53a276629caab517904606a60f9"
+    },
+    {
+      "source_path": "data/user/g47.txt",
+      "file": "opponent_games/public/map_1/public_g47.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "872047ef020e0a32ab3cb2a12909602ec6b02ab7e44fc807955ae92da5a239e6"
+    },
+    {
+      "source_path": "data/user/g48.txt",
+      "file": "opponent_games/public/map_1/public_g48.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "e120c283dcc919a5e09376fbd8783bb7b4c1b67a135185e272a8ce35be43a829"
+    },
+    {
+      "source_path": "data/user/g49.txt",
+      "file": "opponent_games/public/map_1/public_g49.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "8e7d2eab38991f08150e6edbe1bac7f74b2cd2db4ebcdecd7b9aa1a9c1259d84"
+    },
+    {
+      "source_path": "data/user/g5.txt",
+      "file": "opponent_games/public/map_1/public_g5.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "fd148bd3941199110d116e1f868aef907285dc14a4075f3944ead12912b5e977"
+    },
+    {
+      "source_path": "data/user/g50.txt",
+      "file": "opponent_games/public/map_1/public_g50.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "26db42fcd4f5152238ae9dffd0b1687169ee9cb4257a5d0e76281c69fe18f8a7"
+    },
+    {
+      "source_path": "data/user/g51.txt",
+      "file": "opponent_games/public/map_1/public_g51.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "9c86f9c41fc95f6c606a4ea7fbb44ab1c9b87e428f00163f1c72cf0fc6b7dff6"
+    },
+    {
+      "source_path": "data/user/g52.txt",
+      "file": "opponent_games/public/map_1/public_g52.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "60cb24ecb6c4fad693ad0d0202112332b8b03127e8a938a5f969a48da2cf6082"
+    },
+    {
+      "source_path": "data/user/g53.txt",
+      "file": "opponent_games/public/map_1/public_g53.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "2e1ad7d0def2a6b78ff12de9d245230aa7e59dc8ac9c5b2ad8c3942aa251b707"
+    },
+    {
+      "source_path": "data/user/g54.txt",
+      "file": "opponent_games/public/map_1/public_g54.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "d0d0d8a3f9a1e7a004aaa2ffc2619127d03b025bf4743d634625dcbfa465f9a1"
+    },
+    {
+      "source_path": "data/user/g55.txt",
+      "file": "opponent_games/public/map_1/public_g55.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "e5f896f0346e16542312879d1f57eaa2e4cf099ba5ac122f58e74f3ba52fe5e1"
+    },
+    {
+      "source_path": "data/user/g56.txt",
+      "file": "opponent_games/public/map_1/public_g56.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "4a3b8eeb30c566cd846de3e48cb6448d29e74cc2b222b1bdf790574877aaa858"
+    },
+    {
+      "source_path": "data/user/g57.txt",
+      "file": "opponent_games/public/map_1/public_g57.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "32a04be715628d3cc998e05202b3631b2b594ecf54c0635e3eefe5f868e7460b"
+    },
+    {
+      "source_path": "data/user/g58.txt",
+      "file": "opponent_games/public/map_1/public_g58.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "e9041837a122f01fab6543ccc9e8ecb570350e45fb80e39e11fc8e662fa90297"
+    },
+    {
+      "source_path": "data/user/g59.txt",
+      "file": "opponent_games/public/map_1/public_g59.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "66c2b8acae341c1f9fc0c50c64258bc54591af8c02591eb2d96101d6bab6f1bb"
+    },
+    {
+      "source_path": "data/user/g6.txt",
+      "file": "opponent_games/public/map_1/public_g6.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "28d32c4053c90c6e34062c9b8536dfe5cb7202f09f50b41b54eb0c1e832cc507"
+    },
+    {
+      "source_path": "data/user/g60.txt",
+      "file": "opponent_games/public/map_1/public_g60.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "2e38d5dfd2a75fcea1e1d9d54329cb157aa512290fbf23ca702e938c4034fb36"
+    },
+    {
+      "source_path": "data/user/g61.txt",
+      "file": "opponent_games/public/map_1/public_g61.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "ba5b22c809bb42764d9acb2b06359715455ad343a35104a0d69be62c0047b646"
+    },
+    {
+      "source_path": "data/user/g62.txt",
+      "file": "opponent_games/public/map_1/public_g62.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "3962cc7358f928099cfaacc3544ab085f24ef2f52bb47b18d3af01162ed02c3a"
+    },
+    {
+      "source_path": "data/user/g63.txt",
+      "file": "opponent_games/public/map_1/public_g63.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "3073dfa9573fe5b21b5935c164cb0490a774be459fed1ef7fb2bc7d0701571af"
+    },
+    {
+      "source_path": "data/user/g64.txt",
+      "file": "opponent_games/public/map_1/public_g64.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "ac38c85d00fa9c148ea1b9d1086a062f0c4c07f58de1a23fbd9b070ce41434d2"
+    },
+    {
+      "source_path": "data/user/g65.txt",
+      "file": "opponent_games/public/map_1/public_g65.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "b79335f3205fceccd5f2a821699978ae161dc250df7c1834dcfe4b2269fb107e"
+    },
+    {
+      "source_path": "data/user/g66.txt",
+      "file": "opponent_games/public/map_1/public_g66.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "d7469eb46ac5673ae21fa14ef9718d19b2c2a67c4567903e858a4a8591c2710d"
+    },
+    {
+      "source_path": "data/user/g67.txt",
+      "file": "opponent_games/public/map_1/public_g67.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "bfd3a744e9d442456ceee2cd94356fbd20fb0be226815b583593fae7bf75e844"
+    },
+    {
+      "source_path": "data/user/g68.txt",
+      "file": "opponent_games/public/map_1/public_g68.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "4b7489d802163f917ae613743f61e59e1945047e3f145356e930721871daf0e0"
+    },
+    {
+      "source_path": "data/user/g69.txt",
+      "file": "opponent_games/public/map_1/public_g69.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "7dde7805816df1ef2467a7bce6758fcac9bece062eb94b1733d8c51e318c3595"
+    },
+    {
+      "source_path": "data/user/g7.txt",
+      "file": "opponent_games/public/map_1/public_g7.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "2b8257b1df52fbde9f24f2b79542210763e935c9590e4343213c192fb8fc492c"
+    },
+    {
+      "source_path": "data/user/g70.txt",
+      "file": "opponent_games/public/map_1/public_g70.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "812087d3ea569223bcf091b67efdfa5f4691b9c16e0fe31dc83784552873af3e"
+    },
+    {
+      "source_path": "data/user/g71.txt",
+      "file": "opponent_games/public/map_1/public_g71.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "fb074d045113f4f80a9f45f82726a4e5d0772f14bed78533616fd5b063814993"
+    },
+    {
+      "source_path": "data/user/g72.txt",
+      "file": "opponent_games/public/map_1/public_g72.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "902c3d7a370e28d9f5fc9d8f30fdd3694fa91c63c089fa318006f889c0a44864"
+    },
+    {
+      "source_path": "data/user/g73.txt",
+      "file": "opponent_games/public/map_1/public_g73.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "630bd995b51e018e5c1d90d38fe19f5d973b21f6a0061b2445052e5726c98d85"
+    },
+    {
+      "source_path": "data/user/g74.txt",
+      "file": "opponent_games/public/map_1/public_g74.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "839284aaedb787abd7581195a9361daf41567f2e4dd3034dd558070e9ac14b9f"
+    },
+    {
+      "source_path": "data/user/g75.txt",
+      "file": "opponent_games/public/map_1/public_g75.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "da6220d22cbd5dbb1c956aef3685e70ca20a269954f594c3093ce630d604e8f0"
+    },
+    {
+      "source_path": "data/user/g76.txt",
+      "file": "opponent_games/public/map_1/public_g76.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "9c1bdf3722ffc681e1235ad5ecf5046fccd25be929abe3b535cbd4512b3af3d7"
+    },
+    {
+      "source_path": "data/user/g77.txt",
+      "file": "opponent_games/public/map_1/public_g77.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "0d65bdc9978bdd530a830c52f936b7f628e5d2bb95f6ee79a04048e29b2d8619"
+    },
+    {
+      "source_path": "data/user/g78.txt",
+      "file": "opponent_games/public/map_1/public_g78.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "14728b9686a271ccf285893da89aa8c8ae579795bdd9ea336f7d699c076c4d37"
+    },
+    {
+      "source_path": "data/user/g79.txt",
+      "file": "opponent_games/public/map_1/public_g79.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "6df81af978a0b81a320f1508f7cfcb968316bb6d02f23d2b6f604290b8dbefaa"
+    },
+    {
+      "source_path": "data/user/g8.txt",
+      "file": "opponent_games/public/map_1/public_g8.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "f354db7f89619723a59a0a600ed35a3a8cefb197ab2a28eed41c165d37d42a84"
+    },
+    {
+      "source_path": "data/user/g80.txt",
+      "file": "opponent_games/public/map_1/public_g80.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "6b6795883d0e461d046d7fc359d0ccc110325106ef4bcab21506496aae0e4537"
+    },
+    {
+      "source_path": "data/user/g81.txt",
+      "file": "opponent_games/public/map_1/public_g81.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "WildcatLake"
+      ],
+      "rounds": 500,
+      "sha256": "eca0a4fccb960203ebbdfbf2dbfe3cdf8ca035bbf283dc879a30ff0c8d9f99ea"
+    },
+    {
+      "source_path": "data/user/g82.txt",
+      "file": "opponent_games/public/map_1/public_g82.ndjson",
+      "map": "map_1",
+      "players": [
+        "RaptorLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "74cb372ed181e634d9b4e6b16a767f9e4a97413b28a054707a166786d9110e63"
+    },
+    {
+      "source_path": "data/user/g83.txt",
+      "file": "opponent_games/public/map_1/public_g83.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "86880e0fb3edf038400507cafc94b7a172335fd09e0d0c9ced4b13852b76b9b5"
+    },
+    {
+      "source_path": "data/user/g84.txt",
+      "file": "opponent_games/public/map_1/public_g84.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "5c0e4539fbb24a6c171e5093802243c4b320e7cf1b7b99631dd3e7c17cce8623"
+    },
+    {
+      "source_path": "data/user/g85.txt",
+      "file": "opponent_games/public/map_1/public_g85.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "e1f5327af7d39a557ffbb4c8e0df165a1812f58dfedf66e9d05046821eac82b5"
+    },
+    {
+      "source_path": "data/user/g86.txt",
+      "file": "opponent_games/public/map_1/public_g86.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "bb0c2cb1818423e8fc96ae41c0a3baf2c3649e087c146df1fabd751880c3c54a"
+    },
+    {
+      "source_path": "data/user/g87.txt",
+      "file": "opponent_games/public/map_1/public_g87.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "2855f93c48b2d3093133c0d125056db797d01dd9be8c12e63f73f334809a1d56"
+    },
+    {
+      "source_path": "data/user/g88.txt",
+      "file": "opponent_games/public/map_1/public_g88.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "fd35cc62bfb04d4c918ee2684174d463f9aeb9f0c0de3a2d2ef235b8025abd7a"
+    },
+    {
+      "source_path": "data/user/g89.txt",
+      "file": "opponent_games/public/map_1/public_g89.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "Haswell"
+      ],
+      "rounds": 500,
+      "sha256": "22600ee6bac5e2164e126e08fa8f7b45b48fe3ae7dc0017c36167e514c5e562a"
+    },
+    {
+      "source_path": "data/user/g9.txt",
+      "file": "opponent_games/public/map_1/public_g9.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "a26b973118f0f68a58ece21f3a3f23d5c7fbdf0d81f76e32ac1d78a9bfc29a64"
+    },
+    {
+      "source_path": "data/user/g90.txt",
+      "file": "opponent_games/public/map_1/public_g90.ndjson",
+      "map": "map_1",
+      "players": [
+        "Haswell",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "7c7b470971460f691721f2c0cafc986d5a78dda6dcc1fa10531ba2aa8ae3627c"
+    },
+    {
+      "source_path": "data/user/g91.txt",
+      "file": "opponent_games/public/map_1/public_g91.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "c80e1ef21c64f111ec6b064d83d6072cce04c7b2b563a7c98c8513e2393bff29"
+    },
+    {
+      "source_path": "data/user/g92.txt",
+      "file": "opponent_games/public/map_1/public_g92.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "b9fb8ef9ebe2b9750d90bd27c9614d044c0c8733c55f58e859c38dc91cefdbbb"
+    },
+    {
+      "source_path": "data/user/g93.txt",
+      "file": "opponent_games/public/map_1/public_g93.ndjson",
+      "map": "map_1",
+      "players": [
+        "TigerLake",
+        "RocketLake"
+      ],
+      "rounds": 500,
+      "sha256": "28dbe6a7073c7ae9b6dd5979d8851286182191168546a3d4ccc931fe55ca43bf"
+    },
+    {
+      "source_path": "data/user/g94.txt",
+      "file": "opponent_games/public/map_1/public_g94.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "RaptorLake"
+      ],
+      "rounds": 500,
+      "sha256": "9aab19adba2536d4a5351e27d97e74654e2a1d5a74859db80e8e9c7db4859d5c"
+    },
+    {
+      "source_path": "data/user/g95.txt",
+      "file": "opponent_games/public/map_1/public_g95.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "89d05d95872107017ead8b1907304adc01ff79d1969493267ec3893400daf5dd"
+    },
+    {
+      "source_path": "data/user/g96.txt",
+      "file": "opponent_games/public/map_1/public_g96.ndjson",
+      "map": "map_1",
+      "players": [
+        "SkyLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "cf485957316868c75a21b786b3a7b8adfb24282fd122b3931d6939e7455b8cc6"
+    },
+    {
+      "source_path": "data/user/g97.txt",
+      "file": "opponent_games/public/map_1/public_g97.ndjson",
+      "map": "map_1",
+      "players": [
+        "AlderLake",
+        "TigerLake"
+      ],
+      "rounds": 500,
+      "sha256": "26f4754ebef7c920443edf243918f37e19f93f53e243935225801b38886be5ce"
+    },
+    {
+      "source_path": "data/user/g98.txt",
+      "file": "opponent_games/public/map_1/public_g98.ndjson",
+      "map": "map_1",
+      "players": [
+        "RocketLake",
+        "SkyLake"
+      ],
+      "rounds": 500,
+      "sha256": "8e024aae399005e17f46d6a5e931d21302d90dc82793f548f6ba916ffe00cbb1"
+    },
+    {
+      "source_path": "data/user/g99.txt",
+      "file": "opponent_games/public/map_1/public_g99.ndjson",
+      "map": "map_1",
+      "players": [
+        "WildcatLake",
+        "AlderLake"
+      ],
+      "rounds": 500,
+      "sha256": "44c54dc1ea1f98022c57f5491f9ae19f7f7fa3d68bd76c9a4678200272dad820"
+    }
+  ]
+}

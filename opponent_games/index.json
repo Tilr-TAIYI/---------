@@ -1,0 +1,2565 @@
+{
+  "schema_version": 1,
+  "fetched_at": "2026-08-12T16:19:56.333725+00:00",
+  "count": 71,
+  "source": "normal authenticated UI endpoints",
+  "account_user_id": 319,
+  "games": [
+    {
+      "game_id": 230498,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:12:38.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "test1a",
+          "user": "待更新",
+          "score": 1024,
+          "is_win": false,
+          "p90_ns": 15743035,
+          "median_ns": 14931256,
+          "vision_spent": 58
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "test1b",
+          "user": "待更新",
+          "score": 1603,
+          "is_win": true,
+          "p90_ns": 15291009,
+          "median_ns": 14698643,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 230509,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:14:01.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v252roleadj",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1639,
+          "is_win": true,
+          "p90_ns": 550,
+          "median_ns": 390,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1149,
+          "is_win": false,
+          "p90_ns": 15474657,
+          "median_ns": 14832924,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 230614,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T09:19:36.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v253crowdwall",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1292,
+          "is_win": true,
+          "p90_ns": 430,
+          "median_ns": 320,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 499,
+          "is_win": false,
+          "p90_ns": 13626348,
+          "median_ns": 12945248,
+          "vision_spent": 58
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 230747,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T09:23:07.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v249adj5",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1407,
+          "is_win": true,
+          "p90_ns": 450,
+          "median_ns": 330,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 523,
+          "is_win": false,
+          "p90_ns": 13756020,
+          "median_ns": 13000129,
+          "vision_spent": 56
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 230864,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:26:39.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v253crowdwall",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1398,
+          "is_win": false,
+          "p90_ns": 640,
+          "median_ns": 460,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1732,
+          "is_win": true,
+          "p90_ns": 15557413,
+          "median_ns": 14909549,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231115,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:38:13.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 264,
+          "spawn_diagonal": "main",
+          "model": "tanxin16",
+          "user": "女朋友出门了只能跟队长约会",
+          "score": 2475,
+          "is_win": true,
+          "p90_ns": 7210,
+          "median_ns": 5400,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 923,
+          "is_win": false,
+          "p90_ns": 15550685,
+          "median_ns": 14810863,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231173,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T09:41:15.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v254guard400",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1155,
+          "is_win": true,
+          "p90_ns": 460,
+          "median_ns": 340,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 444,
+          "is_win": false,
+          "p90_ns": 13582865,
+          "median_ns": 12973383,
+          "vision_spent": 54
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231367,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:52:05.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v254guard400",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1660,
+          "is_win": true,
+          "p90_ns": 510,
+          "median_ns": 410,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1252,
+          "is_win": false,
+          "p90_ns": 15647387,
+          "median_ns": 14914246,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231394,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:54:11.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 290,
+          "spawn_diagonal": "main",
+          "model": "c35",
+          "user": "南工奶蛙",
+          "score": 2952,
+          "is_win": true,
+          "p90_ns": 319490,
+          "median_ns": 290560,
+          "vision_spent": 84
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 804,
+          "is_win": false,
+          "p90_ns": 15903186,
+          "median_ns": 15043940,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231420,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T09:55:04.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v255guard600",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1480,
+          "is_win": true,
+          "p90_ns": 480,
+          "median_ns": 385,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1252,
+          "is_win": false,
+          "p90_ns": 15731548,
+          "median_ns": 14939655,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231475,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T10:00:43.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 77,
+          "spawn_diagonal": "main",
+          "model": "v256far2",
+          "user": "德州雀魂量化投资LLM",
+          "score": 1580,
+          "is_win": true,
+          "p90_ns": 600,
+          "median_ns": 400,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1439,
+          "is_win": false,
+          "p90_ns": 15640817,
+          "median_ns": 14782185,
+          "vision_spent": 58
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231528,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T10:02:26.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 163,
+          "spawn_diagonal": "main",
+          "model": "test",
+          "user": "Tiuntled-1",
+          "score": 2565,
+          "is_win": true,
+          "p90_ns": 330,
+          "median_ns": 210,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1006,
+          "is_win": false,
+          "p90_ns": 17082247,
+          "median_ns": 16194926,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231640,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T10:02:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 105,
+          "spawn_diagonal": "main",
+          "model": "Hoshimi2V4",
+          "user": "银色子弹",
+          "score": 2229,
+          "is_win": true,
+          "p90_ns": 940,
+          "median_ns": 280,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1013,
+          "is_win": false,
+          "p90_ns": 16105642,
+          "median_ns": 15133743,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 231929,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T10:20:04.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 207,
+          "spawn_diagonal": "main",
+          "model": "v84x",
+          "user": "Convergens",
+          "score": 1658,
+          "is_win": true,
+          "p90_ns": 970,
+          "median_ns": 680,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1002,
+          "is_win": false,
+          "p90_ns": 15549684,
+          "median_ns": 14833058,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 232112,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T10:25:07.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 13,
+          "spawn_diagonal": "main",
+          "model": "p292o139m1e002A",
+          "user": "Binomial",
+          "score": 2336,
+          "is_win": true,
+          "p90_ns": 2630,
+          "median_ns": 710,
+          "vision_spent": 75
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 979,
+          "is_win": false,
+          "p90_ns": 16166516,
+          "median_ns": 15302115,
+          "vision_spent": 58
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 232252,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T10:25:40.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 13,
+          "spawn_diagonal": "main",
+          "model": "p292o139m2e002A",
+          "user": "Binomial",
+          "score": 2862,
+          "is_win": true,
+          "p90_ns": 1140,
+          "median_ns": 500,
+          "vision_spent": 75
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1069,
+          "is_win": false,
+          "p90_ns": 16855382,
+          "median_ns": 16018608,
+          "vision_spent": 58
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 232581,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T10:45:15.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 13,
+          "spawn_diagonal": "main",
+          "model": "p292o139m3e002A",
+          "user": "Binomial",
+          "score": 1474,
+          "is_win": true,
+          "p90_ns": 1070,
+          "median_ns": 600,
+          "vision_spent": 75
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 494,
+          "is_win": false,
+          "p90_ns": 13870060,
+          "median_ns": 13047144,
+          "vision_spent": 58
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 233180,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T11:06:16.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "v1232776",
+          "user": "Capoo",
+          "score": 2061,
+          "is_win": true,
+          "p90_ns": 17120,
+          "median_ns": 10845,
+          "vision_spent": 15
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1379,
+          "is_win": false,
+          "p90_ns": 15445631,
+          "median_ns": 14748201,
+          "vision_spent": 62
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 234093,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T11:47:55.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 53,
+          "spawn_diagonal": "main",
+          "model": "H2C139",
+          "user": "sumikko",
+          "score": 3246,
+          "is_win": true,
+          "p90_ns": 114580,
+          "median_ns": 90465,
+          "vision_spent": 12
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1004,
+          "is_win": false,
+          "p90_ns": 16315806,
+          "median_ns": 15655231,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 234211,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T11:55:29.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 84,
+          "spawn_diagonal": "main",
+          "model": "v74all011",
+          "user": "简简单单啦",
+          "score": 2795,
+          "is_win": true,
+          "p90_ns": 5490,
+          "median_ns": 1310,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1071,
+          "is_win": false,
+          "p90_ns": 16338646,
+          "median_ns": 15641076,
+          "vision_spent": 60
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 234513,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T12:04:57.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "aaa",
+          "user": "待更新",
+          "score": 1399,
+          "is_win": false,
+          "p90_ns": 12044413,
+          "median_ns": 11462112,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 2915,
+          "is_win": true,
+          "p90_ns": 320620,
+          "median_ns": 289600,
+          "vision_spent": 80
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 234749,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T12:10:31.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 53,
+          "spawn_diagonal": "main",
+          "model": "F2C139",
+          "user": "sumikko",
+          "score": 2424,
+          "is_win": true,
+          "p90_ns": 2485060,
+          "median_ns": 1860620,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1651,
+          "is_win": false,
+          "p90_ns": 13463754,
+          "median_ns": 12701256,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 235506,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T12:36:29.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa001",
+          "user": "待更新",
+          "score": 1718,
+          "is_win": false,
+          "p90_ns": 369050,
+          "median_ns": 323905,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 2176,
+          "is_win": true,
+          "p90_ns": 311300,
+          "median_ns": 283920,
+          "vision_spent": 84
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 235531,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T12:37:22.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 282,
+          "spawn_diagonal": "main",
+          "model": "v81b",
+          "user": "白菜菜刀队",
+          "score": 1059,
+          "is_win": false,
+          "p90_ns": 35640,
+          "median_ns": 30575,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2357,
+          "is_win": true,
+          "p90_ns": 391800,
+          "median_ns": 343380,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236033,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T13:00:17.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 224,
+          "spawn_diagonal": "main",
+          "model": "x6patrol",
+          "user": "东川路之虎",
+          "score": 1469,
+          "is_win": true,
+          "p90_ns": 520,
+          "median_ns": 260,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 684,
+          "is_win": false,
+          "p90_ns": 282330,
+          "median_ns": 238000,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236318,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T13:14:02.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1694,
+          "is_win": false,
+          "p90_ns": 374560,
+          "median_ns": 330805,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 2426,
+          "is_win": true,
+          "p90_ns": 315670,
+          "median_ns": 289270,
+          "vision_spent": 86
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236333,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T13:14:29.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1597,
+          "is_win": false,
+          "p90_ns": 402890,
+          "median_ns": 356490,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 3190,
+          "is_win": true,
+          "p90_ns": 333220,
+          "median_ns": 316480,
+          "vision_spent": 84
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236342,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T13:14:54.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1611,
+          "is_win": true,
+          "p90_ns": 271780,
+          "median_ns": 220915,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 980,
+          "is_win": false,
+          "p90_ns": 296850,
+          "median_ns": 257910,
+          "vision_spent": 64
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236475,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T13:27:14.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 129,
+          "spawn_diagonal": "main",
+          "model": "playerv12",
+          "user": "做得都对",
+          "score": 2357,
+          "is_win": true,
+          "p90_ns": 26640,
+          "median_ns": 20250,
+          "vision_spent": 72
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1801,
+          "is_win": false,
+          "p90_ns": 409450,
+          "median_ns": 361540,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236815,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T13:34:42.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1856,
+          "is_win": false,
+          "p90_ns": 383830,
+          "median_ns": 340475,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 2654,
+          "is_win": true,
+          "p90_ns": 318660,
+          "median_ns": 289290,
+          "vision_spent": 84
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236837,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T13:35:16.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1579,
+          "is_win": false,
+          "p90_ns": 409810,
+          "median_ns": 361970,
+          "vision_spent": 40
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 2872,
+          "is_win": true,
+          "p90_ns": 335400,
+          "median_ns": 316780,
+          "vision_spent": 76
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 236857,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T13:35:41.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1941,
+          "is_win": true,
+          "p90_ns": 274510,
+          "median_ns": 228110,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 954,
+          "is_win": false,
+          "p90_ns": 292740,
+          "median_ns": 259045,
+          "vision_spent": 66
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 237006,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T13:43:29.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1507,
+          "is_win": true,
+          "p90_ns": 276290,
+          "median_ns": 227905,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 1052,
+          "is_win": false,
+          "p90_ns": 295790,
+          "median_ns": 259535,
+          "vision_spent": 66
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 237008,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T13:44:01.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa01",
+          "user": "待更新",
+          "score": 1877,
+          "is_win": true,
+          "p90_ns": 281270,
+          "median_ns": 234430,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 1014,
+          "is_win": false,
+          "p90_ns": 296860,
+          "median_ns": 259295,
+          "vision_spent": 72
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 237946,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T14:15:07.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 223,
+          "spawn_diagonal": "main",
+          "model": "ExplorerV13",
+          "user": "Q-Knight",
+          "score": 1655,
+          "is_win": false,
+          "p90_ns": 4170,
+          "median_ns": 3500,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1790,
+          "is_win": true,
+          "p90_ns": 382230,
+          "median_ns": 333200,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238322,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T14:26:59.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 2811,
+          "is_win": true,
+          "p90_ns": 178560,
+          "median_ns": 138905,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 1396,
+          "is_win": false,
+          "p90_ns": 319920,
+          "median_ns": 293910,
+          "vision_spent": 84
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238366,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:30:03.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 3207,
+          "is_win": true,
+          "p90_ns": 200970,
+          "median_ns": 153205,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 1275,
+          "is_win": false,
+          "p90_ns": 332790,
+          "median_ns": 316650,
+          "vision_spent": 80
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238377,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:30:23.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 1778,
+          "is_win": true,
+          "p90_ns": 145800,
+          "median_ns": 106350,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 740,
+          "is_win": false,
+          "p90_ns": 295500,
+          "median_ns": 257095,
+          "vision_spent": 70
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238741,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T14:35:43.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 1846,
+          "is_win": true,
+          "p90_ns": 192450,
+          "median_ns": 150730,
+          "vision_spent": 44
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 1784,
+          "is_win": false,
+          "p90_ns": 16310,
+          "median_ns": 10720,
+          "vision_spent": 24
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238744,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:36:03.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 2082,
+          "is_win": false,
+          "p90_ns": 205400,
+          "median_ns": 159540,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 2386,
+          "is_win": true,
+          "p90_ns": 16870,
+          "median_ns": 10380,
+          "vision_spent": 15
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238745,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:36:24.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 1057,
+          "is_win": false,
+          "p90_ns": 139190,
+          "median_ns": 104585,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 1258,
+          "is_win": true,
+          "p90_ns": 14420,
+          "median_ns": 6025,
+          "vision_spent": 15
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 238957,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T14:42:45.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 1976,
+          "is_win": true,
+          "p90_ns": 191710,
+          "median_ns": 147505,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 1857,
+          "is_win": false,
+          "p90_ns": 16920,
+          "median_ns": 10480,
+          "vision_spent": 30
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239015,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:45:10.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 1939,
+          "is_win": false,
+          "p90_ns": 211050,
+          "median_ns": 164495,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 2225,
+          "is_win": true,
+          "p90_ns": 17340,
+          "median_ns": 10695,
+          "vision_spent": 15
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239018,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:45:32.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa02",
+          "user": "待更新",
+          "score": 806,
+          "is_win": false,
+          "p90_ns": 151740,
+          "median_ns": 112110,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 15,
+          "spawn_diagonal": "anti",
+          "model": "player15",
+          "user": "Capoo",
+          "score": 1159,
+          "is_win": true,
+          "p90_ns": 14750,
+          "median_ns": 8440,
+          "vision_spent": 15
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239167,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:39.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m2p319r1",
+          "user": "Capoo",
+          "score": 2151,
+          "is_win": false,
+          "p90_ns": 17580,
+          "median_ns": 11060,
+          "vision_spent": 30
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2332,
+          "is_win": true,
+          "p90_ns": 204730,
+          "median_ns": 158780,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239168,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:40.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m2p319r1",
+          "user": "Capoo",
+          "score": 2054,
+          "is_win": false,
+          "p90_ns": 17170,
+          "median_ns": 10920,
+          "vision_spent": 5
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2168,
+          "is_win": true,
+          "p90_ns": 201820,
+          "median_ns": 156510,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239169,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:40.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m2p319r2",
+          "user": "Capoo",
+          "score": 2484,
+          "is_win": true,
+          "p90_ns": 16290,
+          "median_ns": 10080,
+          "vision_spent": 21
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2377,
+          "is_win": false,
+          "p90_ns": 202400,
+          "median_ns": 157730,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239170,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:41.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m2p319r2",
+          "user": "Capoo",
+          "score": 2558,
+          "is_win": true,
+          "p90_ns": 16840,
+          "median_ns": 10765,
+          "vision_spent": 7
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2192,
+          "is_win": false,
+          "p90_ns": 208800,
+          "median_ns": 162480,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239171,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:41.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m2p319r3",
+          "user": "Capoo",
+          "score": 2509,
+          "is_win": true,
+          "p90_ns": 18020,
+          "median_ns": 10715,
+          "vision_spent": 15
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2018,
+          "is_win": false,
+          "p90_ns": 215900,
+          "median_ns": 163930,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239172,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:51:42.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m2p319r3",
+          "user": "Capoo",
+          "score": 2647,
+          "is_win": true,
+          "p90_ns": 16340,
+          "median_ns": 10110,
+          "vision_spent": 3
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2137,
+          "is_win": false,
+          "p90_ns": 204040,
+          "median_ns": 155925,
+          "vision_spent": 40
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239186,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m3p319r1",
+          "user": "Capoo",
+          "score": 1436,
+          "is_win": true,
+          "p90_ns": 14670,
+          "median_ns": 7760,
+          "vision_spent": 15
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1027,
+          "is_win": false,
+          "p90_ns": 140290,
+          "median_ns": 107625,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239187,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m3p319r1",
+          "user": "Capoo",
+          "score": 1239,
+          "is_win": true,
+          "p90_ns": 15310,
+          "median_ns": 7820,
+          "vision_spent": 5
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 861,
+          "is_win": false,
+          "p90_ns": 150800,
+          "median_ns": 112870,
+          "vision_spent": 40
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239188,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m3p319r2",
+          "user": "Capoo",
+          "score": 1200,
+          "is_win": true,
+          "p90_ns": 15090,
+          "median_ns": 8745,
+          "vision_spent": 15
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1032,
+          "is_win": false,
+          "p90_ns": 140260,
+          "median_ns": 105305,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239189,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:48.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m3p319r2",
+          "user": "Capoo",
+          "score": 1138,
+          "is_win": true,
+          "p90_ns": 15110,
+          "median_ns": 7980,
+          "vision_spent": 7
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 907,
+          "is_win": false,
+          "p90_ns": 143370,
+          "median_ns": 106635,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239190,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:48.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 211,
+          "spawn_diagonal": "main",
+          "model": "player211",
+          "user": "卷卷不学习",
+          "score": 953,
+          "is_win": false,
+          "p90_ns": 7790,
+          "median_ns": 4950,
+          "vision_spent": 24
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 971,
+          "is_win": true,
+          "p90_ns": 148160,
+          "median_ns": 113280,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239191,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:48.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x19m3p319r3",
+          "user": "Capoo",
+          "score": 1240,
+          "is_win": true,
+          "p90_ns": 14830,
+          "median_ns": 9050,
+          "vision_spent": 15
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 802,
+          "is_win": false,
+          "p90_ns": 150590,
+          "median_ns": 109915,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239192,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T14:51:49.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "x20m3p319r3",
+          "user": "Capoo",
+          "score": 1051,
+          "is_win": false,
+          "p90_ns": 14010,
+          "median_ns": 6275,
+          "vision_spent": 13
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1131,
+          "is_win": true,
+          "p90_ns": 152930,
+          "median_ns": 115575,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239245,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:53:58.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 142,
+          "spawn_diagonal": "main",
+          "model": "FM225351003",
+          "user": "gary318",
+          "score": 788,
+          "is_win": false,
+          "p90_ns": 43540,
+          "median_ns": 16820,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2528,
+          "is_win": true,
+          "p90_ns": 202650,
+          "median_ns": 159500,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239500,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:58:11.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 129,
+          "spawn_diagonal": "main",
+          "model": "playerv13",
+          "user": "做得都对",
+          "score": 1660,
+          "is_win": false,
+          "p90_ns": 21730,
+          "median_ns": 11690,
+          "vision_spent": 72
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2367,
+          "is_win": true,
+          "p90_ns": 198290,
+          "median_ns": 154885,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 239581,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T14:58:52.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 15,
+          "spawn_diagonal": "main",
+          "model": "v20finalm2p319",
+          "user": "Capoo",
+          "score": 2180,
+          "is_win": true,
+          "p90_ns": 16330,
+          "median_ns": 10315,
+          "vision_spent": 7
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1938,
+          "is_win": false,
+          "p90_ns": 203820,
+          "median_ns": 155305,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 240305,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T15:13:07.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 5,
+          "spawn_diagonal": "main",
+          "model": "v674a08",
+          "user": "1",
+          "score": 1852,
+          "is_win": false,
+          "p90_ns": 680,
+          "median_ns": 320,
+          "vision_spent": 3
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2001,
+          "is_win": true,
+          "p90_ns": 187980,
+          "median_ns": 144625,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 240832,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T15:23:50.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 51,
+          "spawn_diagonal": "main",
+          "model": "WYRQ12099M1",
+          "user": "star-dlut",
+          "score": 2449,
+          "is_win": true,
+          "p90_ns": 9880,
+          "median_ns": 3670,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1922,
+          "is_win": false,
+          "p90_ns": 186730,
+          "median_ns": 141645,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 240833,
+      "stage": 1,
+      "map_id": 2,
+      "map_name": "地图2",
+      "created_at": "2026-08-12T15:23:58.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 24,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 51,
+          "spawn_diagonal": "main",
+          "model": "WYRQ12099M2",
+          "user": "star-dlut",
+          "score": 2980,
+          "is_win": true,
+          "p90_ns": 6590,
+          "median_ns": 3270,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 1599,
+          "is_win": false,
+          "p90_ns": 216710,
+          "median_ns": 166560,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 240837,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T15:24:03.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 51,
+          "spawn_diagonal": "main",
+          "model": "WYRQ12099M3",
+          "user": "star-dlut",
+          "score": 1546,
+          "is_win": true,
+          "p90_ns": 6050,
+          "median_ns": 2760,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 855,
+          "is_win": false,
+          "p90_ns": 160320,
+          "median_ns": 119455,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 240906,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T15:26:40.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 5,
+          "spawn_diagonal": "main",
+          "model": "v674c11",
+          "user": "1",
+          "score": 910,
+          "is_win": true,
+          "p90_ns": 760,
+          "median_ns": 320,
+          "vision_spent": 3
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 767,
+          "is_win": false,
+          "p90_ns": 152720,
+          "median_ns": 116120,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 241653,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T15:33:42.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 6,
+          "spawn_diagonal": "main",
+          "model": "r128a12m3p319r1",
+          "user": "566",
+          "score": 1519,
+          "is_win": true,
+          "p90_ns": 7750,
+          "median_ns": 5455,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 837,
+          "is_win": false,
+          "p90_ns": 151560,
+          "median_ns": 113960,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 242313,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T15:42:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 264,
+          "spawn_diagonal": "main",
+          "model": "tx22",
+          "user": "女朋友出门了只能跟队长约会",
+          "score": 2926,
+          "is_win": true,
+          "p90_ns": 2590,
+          "median_ns": 2150,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2123,
+          "is_win": false,
+          "p90_ns": 187290,
+          "median_ns": 143905,
+          "vision_spent": 40
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 243156,
+      "stage": 1,
+      "map_id": 3,
+      "map_name": "地图3",
+      "created_at": "2026-08-12T15:54:36.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 78,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 274,
+          "spawn_diagonal": "main",
+          "model": "Model012",
+          "user": "27 bluff",
+          "score": 1880,
+          "is_win": true,
+          "p90_ns": 8790,
+          "median_ns": 6120,
+          "vision_spent": 4
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 797,
+          "is_win": false,
+          "p90_ns": 146120,
+          "median_ns": 109795,
+          "vision_spent": 42
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 243544,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T16:02:47.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 321,
+          "spawn_diagonal": "main",
+          "model": "player",
+          "user": "待更新",
+          "score": 1773,
+          "is_win": false,
+          "p90_ns": 6510,
+          "median_ns": 5370,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2026,
+          "is_win": true,
+          "p90_ns": 178100,
+          "median_ns": 139165,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 243938,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T16:09:07.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 321,
+          "spawn_diagonal": "main",
+          "model": "player",
+          "user": "待更新",
+          "score": 1070,
+          "is_win": false,
+          "p90_ns": 450,
+          "median_ns": 320,
+          "vision_spent": 0
+        },
+        {
+          "side": 2,
+          "user_id": 319,
+          "spawn_diagonal": "anti",
+          "model": "player319",
+          "user": "待更新",
+          "score": 2239,
+          "is_win": true,
+          "p90_ns": 177660,
+          "median_ns": 139995,
+          "vision_spent": 44
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    },
+    {
+      "game_id": 244808,
+      "stage": 1,
+      "map_id": 1,
+      "map_name": "地图1",
+      "created_at": "2026-08-12T16:19:24.000Z",
+      "rounds": 500,
+      "raw_map_obstacles": 40,
+      "players": [
+        {
+          "side": 1,
+          "user_id": 319,
+          "spawn_diagonal": "main",
+          "model": "awa03",
+          "user": "待更新",
+          "score": 2534,
+          "is_win": true,
+          "p90_ns": 15080,
+          "median_ns": 11110,
+          "vision_spent": 42
+        },
+        {
+          "side": 2,
+          "user_id": 290,
+          "spawn_diagonal": "anti",
+          "model": "player290",
+          "user": "南工奶蛙",
+          "score": 1456,
+          "is_win": false,
+          "p90_ns": 319730,
+          "median_ns": 288635,
+          "vision_spent": 80
+        }
+      ],
+      "source": "authenticated UI: /api/user/get_game_log"
+    }
+  ]
+}
