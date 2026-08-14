@@ -65,9 +65,17 @@ struct Runtime {
     Position last_npc[MAX_NPCS];
     int16_t npc_seen[MAX_NPCS];
     int candidate_maps;
+    int known_cells;
     int map_id;
     int last_round;
     bool bought_vision;
+    Position spawn[2];
+    Position recent_positions[2][8];
+    uint8_t recent_count[2];
+    uint8_t recent_next[2];
+    int last_target[2];
+    int stagnant_rounds[2];
+    int previous_gold[2];
 
     Runtime() {
         buildDistances();
@@ -121,12 +129,22 @@ struct Runtime {
         for (int i = 0; i < 2; ++i) {
             last_enemy[i] = {-1, -1};
             enemy_seen[i] = -1;
+            spawn[i] = {-1, -1};
+            recent_count[i] = 0;
+            recent_next[i] = 0;
+            last_target[i] = -1;
+            stagnant_rounds[i] = 0;
+            previous_gold[i] = 0;
+            for (Position& position : recent_positions[i]) {
+                position = {-1, -1};
+            }
         }
         for (int i = 0; i < MAX_NPCS; ++i) {
             last_npc[i] = {-1, -1};
             npc_seen[i] = -1;
         }
         candidate_maps = 0x7;
+        known_cells = 0;
         map_id = 0;
         last_round = -1;
         bought_vision = false;
@@ -137,15 +155,38 @@ struct Runtime {
             reset();
         }
         last_round = input.round;
+        for (int unit = 0; unit < 2; ++unit) {
+            if (input.round == 0 && !validPosition(spawn[unit])) {
+                spawn[unit] = input.my_units[unit];
+            }
+            if (validPosition(input.my_units[unit])) {
+                if (recent_count[unit] != 0) {
+                    int previous_index = (recent_next[unit] + 7) & 7;
+                    Position previous = recent_positions[unit][previous_index];
+                    if (previous.row == input.my_units[unit].row
+                            && previous.col == input.my_units[unit].col
+                            && input.my_units_gold[unit] <= previous_gold[unit]) {
+                        ++stagnant_rounds[unit];
+                    } else {
+                        stagnant_rounds[unit] = 0;
+                    }
+                }
+                recent_positions[unit][recent_next[unit]] = input.my_units[unit];
+                recent_next[unit] = static_cast<uint8_t>((recent_next[unit] + 1) & 7);
+                if (recent_count[unit] < 8) ++recent_count[unit];
+                previous_gold[unit] = input.my_units_gold[unit];
+            }
+        }
         int survivors = candidate_maps;
-        int observed_cells = 0;
         for (int row = 0; row < N; ++row) {
             for (int col = 0; col < N; ++col) {
                 int value = input.grid[row][col];
                 if (value == UNKNOWN) {
                     continue;
                 }
-                ++observed_cells;
+                if (terrain[row][col] < 0) {
+                    ++known_cells;
+                }
                 terrain[row][col] = value == WALL ? 1 : 0;
                 content[row][col] = static_cast<int16_t>(value);
                 last_seen[row][col] = static_cast<int16_t>(input.round);
@@ -159,7 +200,7 @@ struct Runtime {
         }
         candidate_maps = survivors;
         // A template is authoritative only after the complete terrain has been observed.
-        map_id = observed_cells == CELLS
+        map_id = known_cells == CELLS
                ? (survivors == 1) ? 1 : (survivors == 2) ? 2 : (survivors == 4) ? 3 : 0
                : 0;
 
@@ -203,6 +244,7 @@ struct Runtime {
 
 Runtime runtime;
 
+#ifndef STRATEGY_FAST
 struct JointResult {
     Position positions[2];
     int collisions;
@@ -250,6 +292,7 @@ void legalizeJoint(const GameInput& input, int* actions[2], const int lengths[2]
         }
     }
 }
+#endif
 
 int npcCountAt(int row, int col, int round) {
     int count = 0;
@@ -271,6 +314,7 @@ bool enemyAt(int row, int col, const GameInput& input) {
     return false;
 }
 
+#ifndef STRATEGY_FAST
 int nearestEnemyDistance(Position pos, const GameInput& input) {
     int best = 99;
     bool visible = false;
@@ -315,7 +359,6 @@ int territoryBias(int unit, int row, int col, const GameInput& input) {
     return 7 - distance;
 }
 
-#ifndef STRATEGY_FAST
 int regionAt(int row, int col) {
     if (row >= 4 && row <= 12 && col >= 4 && col <= 12) return 1;
     if (row <= 3 && col <= 12) return 2;
@@ -664,86 +707,495 @@ GameOutput balancedDecision(const GameInput& input) {
 #endif
 
 #ifdef STRATEGY_FAST
-int fastStepScore(int unit, Position pos, int action, int depth, int gold,
-                   const GameInput& input, Position peer) {
-    int row = pos.row + DR[action];
-    int col = pos.col + DC[action];
-    (void)peer;
-    if (runtime.wallAt(row, col) || enemyAt(row, col, input)) return -INF_SCORE;
-    int score = centerBias(row, col) * 3 + territoryBias(unit, row, col, input);
-    int value = visibleGoldValue(row, col, input);
-    if (value > 0) score += ((65 * value + 99) / 100) * 120;
-    if (input.grid[row][col] == BOMB) score -= 220 + gold * 35;
-    if (npcCountAt(row, col, input.round) >= 3) score -= 100 + gold * 4;
-    if (runtime.last_seen[row][col] < 0) score += 20;
-    else if (input.round - runtime.last_seen[row][col] > 10) score += 8;
-    int enemy_distance = nearestEnemyDistance({row, col}, input);
-    if (value > 0 && enemy_distance <= depth + 1) score -= value * 12;
-    return score;
+constexpr int FAST_TARGETS = 8;
+constexpr uint8_t UNREACHABLE = 0xff;
+
+enum class TargetType : uint8_t { Gold, Frontier, Region, Hold };
+
+struct Target {
+    uint16_t cell;
+    TargetType type;
+    int base;
+    uint8_t unknown_view;
+    uint8_t region;
+};
+
+struct DistanceField {
+    uint8_t value[CELLS];
+};
+
+struct Route {
+    int actions[S];
+    Position positions[S + 1];
+    int prefix_score[S + 1];
+    int cells[S];
+    uint8_t flags[S];
+    uint8_t npc_count[S];
+    uint8_t unknown_final[S + 1];
+    uint8_t recent_final[S + 1];
+    int progress[S + 1];
+    int reverse_prefix[S + 1];
+    int stay_prefix[S + 1];
+};
+
+struct FastPlan {
+    int score;
+    int pickup;
+    int non_stay;
+    int target_index[2];
+    int k;
+    int order;
+    bool valid;
+};
+
+int fastRegionAt(int row, int col) {
+    if (row >= 4 && row <= 12 && col >= 4 && col <= 12) return 1;
+    if (row <= 3 && col <= 12) return 2;
+    if (col <= 3 && row >= 4) return 3;
+    if (row >= 13 && col >= 4) return 4;
+    return 5;
+}
+
+int unknownView(Position center) {
+    int count = 0;
+    for (int row = center.row - 2; row <= center.row + 2; ++row) {
+        for (int col = center.col - 2; col <= center.col + 2; ++col) {
+            count += inside(row, col) && runtime.terrain[row][col] < 0;
+        }
+    }
+    return count;
+}
+
+bool sameCell(Position left, Position right) {
+    return left.row == right.row && left.col == right.col;
+}
+
+int positionDistance(Position left, Position right) {
+    int dr = left.row - right.row;
+    int dc = left.col - right.col;
+    return (dr < 0 ? -dr : dr) + (dc < 0 ? -dc : dc);
+}
+
+void insertFastTarget(Target targets[FAST_TARGETS], int& count, Target candidate,
+                      int reserved) {
+    for (int index = 0; index < count; ++index) {
+        if (targets[index].cell == candidate.cell && targets[index].type == candidate.type) return;
+    }
+    if (count < reserved) {
+        targets[count++] = candidate;
+        return;
+    }
+    int worst = 0;
+    for (int index = 1; index < count; ++index) {
+        if (targets[index].base < targets[worst].base) worst = index;
+    }
+    if (candidate.base > targets[worst].base) targets[worst] = candidate;
+}
+
+int buildTargets(const GameInput& input, Target targets[FAST_TARGETS]) {
+    int count = 0;
+    for (int row = 0; row < N; ++row) {
+        for (int col = 0; col < N; ++col) {
+            int value = visibleGoldValue(row, col, input);
+            if (value <= 0) continue;
+            Position position{row, col};
+            int distance = runtime.distance(input.my_units[0], position);
+            int other_distance = runtime.distance(input.my_units[1], position);
+            if (other_distance < distance) distance = other_distance;
+            int pickup = (65 * value + 99) / 100;
+            Target target{static_cast<uint16_t>(cellId(row, col)), TargetType::Gold,
+                          pickup * 16 - distance * 5,
+                          static_cast<uint8_t>(unknownView(position)),
+                          static_cast<uint8_t>(fastRegionAt(row, col))};
+            insertFastTarget(targets, count, target, 4);
+        }
+    }
+
+    for (int unit = 0; unit < 2 && count < 6; ++unit) {
+        int best_cell = -1;
+        int best_score = -INF_SCORE;
+        int best_unknown = 0;
+        for (int row = 0; row < N; ++row) {
+            for (int col = 0; col < N; ++col) {
+                if (runtime.terrain[row][col] != 0) continue;
+                Position position{row, col};
+                int unseen = unknownView(position);
+                if (unseen == 0) continue;
+                if (count > 0 && targets[count - 1].type == TargetType::Frontier) {
+                    Position first{targets[count - 1].cell / N, targets[count - 1].cell % N};
+                    if (positionDistance(position, first) < 5) continue;
+                }
+                int distance = runtime.distance(input.my_units[unit], position);
+                int score = unseen * 18 - distance * 3;
+                if (score > best_score || (score == best_score && cellId(row, col) < best_cell)) {
+                    best_score = score;
+                    best_cell = cellId(row, col);
+                    best_unknown = unseen;
+                }
+            }
+        }
+        if (best_cell >= 0) {
+            targets[count++] = {static_cast<uint16_t>(best_cell), TargetType::Frontier,
+                                best_score, static_cast<uint8_t>(best_unknown),
+                                static_cast<uint8_t>(fastRegionAt(best_cell / N, best_cell % N))};
+        }
+    }
+
+    int region_cell = -1;
+    int region_base = -INF_SCORE;
+    int region_id = 0;
+    if (input.snapshot_valid == 1) {
+        for (int index = 0; index < REGION_COUNT; ++index) {
+            const RegionStat& stat = input.snapshot.regions[index];
+            int remaining = stat.gold_remaining + stat.gold_generated - stat.gold_collected;
+            int score = remaining - stat.occupants * 4;
+            if (score > region_base) {
+                region_base = score;
+                region_id = stat.id;
+            }
+        }
+    }
+    const Position ring[4] = {{4, 4}, {4, 12}, {12, 12}, {12, 4}};
+    Position preferred = ring[(input.round >> 3) & 3];
+    for (int row = 0; row < N; ++row) {
+        for (int col = 0; col < N; ++col) {
+            if (runtime.wallAt(row, col)) continue;
+            if (region_id != 0 && fastRegionAt(row, col) != region_id) continue;
+            int distance = positionDistance({row, col}, preferred);
+            if (region_cell < 0 || distance < positionDistance({region_cell / N, region_cell % N}, preferred)) {
+                region_cell = cellId(row, col);
+            }
+        }
+    }
+    if (count < FAST_TARGETS - 1 && region_cell >= 0) {
+        targets[count++] = {static_cast<uint16_t>(region_cell), TargetType::Region,
+                            region_base == -INF_SCORE ? 4 : region_base / 8,
+                            static_cast<uint8_t>(unknownView({region_cell / N, region_cell % N})),
+                            static_cast<uint8_t>(fastRegionAt(region_cell / N, region_cell % N))};
+    }
+    targets[count++] = {0xffff, TargetType::Hold, 0, 0, 0};
+    return count;
+}
+
+void buildDistanceField(const Target& target, DistanceField& field) {
+    std::memset(field.value, 0xff, sizeof(field.value));
+    if (target.type == TargetType::Hold) return;
+    int queue[CELLS];
+    int head = 0;
+    int tail = 0;
+    queue[tail++] = target.cell;
+    field.value[target.cell] = 0;
+    while (head < tail) {
+        int current = queue[head++];
+        int row = current / N;
+        int col = current % N;
+        for (int action = 0; action < 4; ++action) {
+            int next_row = row + DR[action];
+            int next_col = col + DC[action];
+            if (runtime.wallAt(next_row, next_col)) continue;
+            int next = cellId(next_row, next_col);
+            if (field.value[next] != UNREACHABLE) continue;
+            field.value[next] = static_cast<uint8_t>(field.value[current] + 1);
+            queue[tail++] = next;
+        }
+    }
+}
+
+int recentEndpointPenalty(int unit, Position position) {
+    int penalty = 0;
+    for (int index = 0; index < runtime.recent_count[unit]; ++index) {
+        if (sameCell(runtime.recent_positions[unit][index], position)) penalty += 3;
+    }
+    return penalty;
+}
+
+int safeContinuation(Position position, int previous_action, int unit,
+                     const GameInput& input) {
+    int best_action = STAY;
+    int best_score = -INF_SCORE;
+    for (int action = 0; action < 4; ++action) {
+        Position next{position.row + DR[action], position.col + DC[action]};
+        if (runtime.wallAt(next.row, next.col) || enemyAt(next.row, next.col, input)) continue;
+        int score = unknownView(next) * 12 - recentEndpointPenalty(unit, next) * 5;
+        if (previous_action == action) score += 7;
+        if (previous_action != STAY && (action ^ 1) == previous_action) score -= 9;
+        if (score > best_score) {
+            best_score = score;
+            best_action = action;
+        }
+    }
+    return best_action;
+}
+
+void buildRoute(int unit, const Target& target, const DistanceField& field,
+                const GameInput& input, Route& route) {
+    route.positions[0] = input.my_units[unit];
+    route.prefix_score[0] = 0;
+    route.unknown_final[0] = static_cast<uint8_t>(unknownView(route.positions[0]));
+    route.recent_final[0] = static_cast<uint8_t>(recentEndpointPenalty(unit, route.positions[0]));
+    route.progress[0] = 0;
+    route.reverse_prefix[0] = 0;
+    route.stay_prefix[0] = 0;
+    int previous_action = STAY;
+    int gold_entries = 0;
+    bool target_reached = target.type == TargetType::Hold;
+    for (int depth = 0; depth < S; ++depth) {
+        Position position = route.positions[depth];
+        int action = STAY;
+        int current = cellId(position.row, position.col);
+        uint8_t current_distance = field.value[current];
+        if (target.type != TargetType::Hold && !target_reached && current_distance != 0) {
+            for (int candidate = 0; candidate < 4; ++candidate) {
+                Position next{position.row + DR[candidate], position.col + DC[candidate]};
+                if (runtime.wallAt(next.row, next.col) || enemyAt(next.row, next.col, input)) continue;
+                uint8_t next_distance = field.value[cellId(next.row, next.col)];
+                if (next_distance == UNREACHABLE || next_distance >= current_distance) continue;
+                int candidate_score = -recentEndpointPenalty(unit, next) * 4;
+                if (previous_action == candidate) candidate_score += 2;
+                if (action == STAY || candidate_score > route.prefix_score[depth + 1]) {
+                    action = candidate;
+                    route.prefix_score[depth + 1] = candidate_score;
+                }
+            }
+        } else if (target.type == TargetType::Gold && gold_entries < 2) {
+            if (current == target.cell) {
+                if (gold_entries == 0) gold_entries = 1;
+                if (gold_entries == 1 && depth + 1 < S) {
+                    action = safeContinuation(position, previous_action, unit, input);
+                }
+            } else {
+                for (int candidate = 0; candidate < 4; ++candidate) {
+                    Position next{position.row + DR[candidate], position.col + DC[candidate]};
+                    if (cellId(next.row, next.col) == target.cell) {
+                        action = candidate;
+                        gold_entries = 2;
+                        break;
+                    }
+                }
+            }
+        } else if (target.type == TargetType::Frontier || target.type == TargetType::Region) {
+            action = safeContinuation(position, previous_action, unit, input);
+        }
+        Position next = position;
+        if (action != STAY) {
+            next.row += DR[action];
+            next.col += DC[action];
+            if (runtime.wallAt(next.row, next.col) || enemyAt(next.row, next.col, input)) {
+                action = STAY;
+                next = position;
+            }
+        }
+        if (target.type != TargetType::Hold && cellId(next.row, next.col) == target.cell) {
+            target_reached = true;
+            if (target.type == TargetType::Gold && action != STAY) ++gold_entries;
+        }
+        route.actions[depth] = action;
+        route.positions[depth + 1] = next;
+        route.prefix_score[depth + 1] = route.prefix_score[depth] + (action != STAY);
+        route.cells[depth] = cellId(next.row, next.col);
+        route.flags[depth] = static_cast<uint8_t>((action != STAY ? 1 : 0)
+                           | (input.grid[next.row][next.col] == BOMB ? 2 : 0));
+        route.npc_count[depth] = static_cast<uint8_t>(npcCountAt(next.row, next.col, input.round));
+        route.unknown_final[depth + 1] = static_cast<uint8_t>(unknownView(next));
+        route.recent_final[depth + 1] = static_cast<uint8_t>(recentEndpointPenalty(unit, next));
+        uint8_t start_distance = target.type == TargetType::Hold
+                               ? UNREACHABLE : field.value[cellId(route.positions[0].row,
+                                                                 route.positions[0].col)];
+        uint8_t end_distance = target.type == TargetType::Hold
+                             ? UNREACHABLE : field.value[cellId(next.row, next.col)];
+        route.progress[depth + 1] = start_distance == UNREACHABLE || end_distance == UNREACHABLE
+                                  ? 0 : static_cast<int>(start_distance) - end_distance;
+        route.reverse_prefix[depth + 1] = route.reverse_prefix[depth]
+                                        + (action != STAY && previous_action != STAY
+                                           && (action ^ 1) == previous_action);
+        route.stay_prefix[depth + 1] = route.stay_prefix[depth] + (action == STAY);
+        previous_action = action;
+    }
+}
+
+int viewOverlap(Position left, Position right) {
+    int row_begin = left.row - 2 > right.row - 2 ? left.row - 2 : right.row - 2;
+    int row_end = left.row + 2 < right.row + 2 ? left.row + 2 : right.row + 2;
+    int col_begin = left.col - 2 > right.col - 2 ? left.col - 2 : right.col - 2;
+    int col_end = left.col + 2 < right.col + 2 ? left.col + 2 : right.col + 2;
+    int result = 0;
+    for (int row = row_begin; row <= row_end; ++row) {
+        for (int col = col_begin; col <= col_end; ++col) {
+            result += inside(row, col) && runtime.terrain[row][col] < 0;
+        }
+    }
+    return result;
+}
+
+bool wasRecentEndpoint(int unit, Position position, int turns_back) {
+    if (runtime.recent_count[unit] <= turns_back) return false;
+    int index = (runtime.recent_next[unit] + 7 - turns_back) & 7;
+    return sameCell(runtime.recent_positions[unit][index], position);
+}
+
+FastPlan evaluateFastPlan(const GameInput& input, const Target targets[FAST_TARGETS],
+                          const DistanceField fields[FAST_TARGETS],
+                          const Route routes[2][FAST_TARGETS], int left_target,
+                          int right_target, int k, int order) {
+    FastPlan plan{-INF_SCORE, 0, 0, {left_target, right_target}, k, order, false};
+    Position positions[2] = {input.my_units[0], input.my_units[1]};
+    int carried[2] = {input.my_units_gold[0], input.my_units_gold[1]};
+    int touched_ids[S];
+    int residual_gold[S];
+    int touched_count = 0;
+    int triggered_bombs[S];
+    int bomb_count = 0;
+    int loss = 0;
+    int lengths[2] = {k, S - k};
+    int selected[2] = {left_target, right_target};
+
+    for (int phase = 0; phase < 2; ++phase) {
+        int unit = phase == 0 ? order : 1 - order;
+        const Route& route = routes[unit][selected[unit]];
+        for (int step = 0; step < lengths[unit]; ++step) {
+            int action = route.actions[step];
+            if (action == STAY) {
+                continue;
+            }
+            Position next{positions[unit].row + DR[action], positions[unit].col + DC[action]};
+            if (runtime.wallAt(next.row, next.col) || enemyAt(next.row, next.col, input)
+                    || sameCell(next, positions[1 - unit])) return plan;
+            positions[unit] = next;
+            ++plan.non_stay;
+            int id = route.cells[step];
+            int gold_index = 0;
+            while (gold_index < touched_count && touched_ids[gold_index] != id) ++gold_index;
+            if (gold_index == touched_count) {
+                touched_ids[touched_count] = id;
+                residual_gold[touched_count] = visibleGoldValue(next.row, next.col, input);
+                ++touched_count;
+            }
+            if (residual_gold[gold_index] > 0) {
+                int taken = (65 * residual_gold[gold_index] + 99) / 100;
+                if (taken > residual_gold[gold_index]) taken = residual_gold[gold_index];
+                residual_gold[gold_index] -= taken;
+                carried[unit] += taken;
+                plan.pickup += taken;
+            }
+            bool bomb = (route.flags[step] & 2) != 0;
+            if (bomb) {
+                int bomb_index = 0;
+                while (bomb_index < bomb_count && triggered_bombs[bomb_index] != id) ++bomb_index;
+                if (bomb_index == bomb_count) {
+                    triggered_bombs[bomb_count++] = id;
+                    int burned = (carried[unit] + 9) / 10;
+                    carried[unit] -= burned;
+                    loss += burned;
+                }
+            }
+            if (route.npc_count[step] >= 3) {
+                int trampled = (carried[unit] + 19) / 20;
+                carried[unit] -= trampled;
+                loss += trampled;
+            }
+        }
+    }
+
+    (void)fields;
+    const Route& left_route = routes[0][left_target];
+    const Route& right_route = routes[1][right_target];
+    int progress[2] = {left_route.progress[k], right_route.progress[S - k]};
+    int overlap = viewOverlap(positions[0], positions[1]);
+    int new_view = left_route.unknown_final[k] + right_route.unknown_final[S - k] - overlap;
+    int exploration_factor = 1 + (runtime.stagnant_rounds[0] > runtime.stagnant_rounds[1]
+                                ? runtime.stagnant_rounds[0] : runtime.stagnant_rounds[1]);
+    if (exploration_factor > 4) exploration_factor = 4;
+    plan.score = (plan.pickup - loss) * 64 + (progress[0] + progress[1]) * 10
+               + new_view * exploration_factor * 3 - overlap * 2;
+    if (targets[left_target].type == TargetType::Region) plan.score += targets[left_target].base;
+    if (targets[right_target].type == TargetType::Region) plan.score += targets[right_target].base;
+    if (left_target == right_target && targets[left_target].type != TargetType::Gold
+            && targets[left_target].type != TargetType::Hold) plan.score -= 45;
+    if (positionDistance(positions[0], positions[1]) <= 1) plan.score -= 12;
+    if (plan.pickup == 0 && new_view == 0 && progress[0] + progress[1] <= 0) {
+        int reverse_count = left_route.reverse_prefix[k] + right_route.reverse_prefix[S - k];
+        int stay_count = left_route.stay_prefix[k] + right_route.stay_prefix[S - k];
+        plan.score -= reverse_count * 28 + stay_count * 4;
+        if (wasRecentEndpoint(0, positions[0], 2)) plan.score -= 90;
+        if (wasRecentEndpoint(1, positions[1], 2)) plan.score -= 90;
+        plan.score -= left_route.recent_final[k] * 8;
+        plan.score -= right_route.recent_final[S - k] * 8;
+    }
+    plan.valid = true;
+    return plan;
+}
+
+bool betterFastPlan(const FastPlan& candidate, const FastPlan& best) {
+    if (!candidate.valid) return false;
+    if (!best.valid || candidate.score != best.score) return candidate.score > best.score;
+    if (candidate.pickup != best.pickup) return candidate.pickup > best.pickup;
+    if (candidate.non_stay != best.non_stay) return candidate.non_stay > best.non_stay;
+    return false;
 }
 
 GameOutput fastDecision(const GameInput& input) {
     GameOutput output{};
-    output.k = 3;
-    output.order = 0;
+    for (int& action : output.actions) action = STAY;
+    output.k = 0;
+    output.order = 1;
     output.vp = 0;
-    int unit_score[2] = {0, 0};
-    for (int unit = 0; unit < 2; ++unit) {
-        Position pos = input.my_units[unit];
-        Position peer = input.my_units[1 - unit];
-        for (int depth = 0; depth < 3; ++depth) {
-            int best_action = STAY;
-            int best_score = -INF_SCORE;
-            for (int action = 0; action < 4; ++action) {
-                int score = fastStepScore(unit, pos, action, depth,
-                                          input.my_units_gold[unit], input, peer);
-                if (score > best_score) {
-                    best_score = score;
-                    best_action = action;
+    if (!validPosition(input.my_units[0]) || !validPosition(input.my_units[1])) return output;
+
+    Target targets[FAST_TARGETS]{};
+    int target_count = buildTargets(input, targets);
+    DistanceField fields[FAST_TARGETS];
+    Route routes[2][FAST_TARGETS]{};
+    for (int target = 0; target < target_count; ++target) {
+        buildDistanceField(targets[target], fields[target]);
+        for (int unit = 0; unit < 2; ++unit) {
+            buildRoute(unit, targets[target], fields[target], input, routes[unit][target]);
+        }
+    }
+
+    FastPlan best{-INF_SCORE, 0, 0, {-1, -1}, 0, 1, false};
+    for (int left_target = 0; left_target < target_count; ++left_target) {
+        for (int right_target = 0; right_target < target_count; ++right_target) {
+            for (int k = 0; k <= S; ++k) {
+                int order_begin = k == S ? 0 : k == 0 ? 1 : 0;
+                int order_end = k == 0 || k == S ? order_begin + 1 : 2;
+                for (int order = order_begin; order < order_end; ++order) {
+                    FastPlan candidate = evaluateFastPlan(input, targets, fields, routes,
+                                                          left_target, right_target, k, order);
+                    if (betterFastPlan(candidate, best)) best = candidate;
                 }
             }
-            output.actions[unit * 3 + depth] = best_action;
-            if (best_action != STAY) {
-                pos.row += DR[best_action];
-                pos.col += DC[best_action];
-            }
-            unit_score[unit] += best_score == -INF_SCORE ? -1000 : best_score;
         }
     }
-    const int* actions[2] = {output.actions, output.actions + 3};
-    const int lengths[2] = {3, 3};
-    JointResult order0 = simulateJoint(input, actions, lengths, 0);
-    JointResult order1 = simulateJoint(input, actions, lengths, 1);
+    if (!best.valid) return output;
 
-    int score0_units[2] = {0, 0};
-    int score1_units[2] = {0, 0};
-    const JointResult* results[2] = {&order0, &order1};
-    int* scores[2] = {score0_units, score1_units};
-    for (int choice = 0; choice < 2; ++choice) {
-        for (int unit = 0; unit < 2; ++unit) {
-            Position pos = input.my_units[unit];
-            for (int step = 0; step < 3; ++step) {
-                int action = actions[unit][step];
-                if (!results[choice]->executed[unit][step]) continue;
-                scores[choice][unit] += fastStepScore(unit, pos, action, step,
-                                                       input.my_units_gold[unit], input, pos);
-                pos.row += DR[action];
-                pos.col += DC[action];
-            }
-        }
+    output.k = best.k;
+    output.order = best.order;
+    for (int step = 0; step < best.k; ++step) {
+        output.actions[step] = routes[0][best.target_index[0]].actions[step];
     }
-    int score0 = score0_units[0] + score0_units[1] - order0.collisions * 220
-               + (score0_units[0] >= score0_units[1] ? 4 : 0);
-    int score1 = score1_units[0] + score1_units[1] - order1.collisions * 220
-               + (score1_units[1] > score1_units[0] ? 4 : 0);
-    output.order = score1 > score0 ? 1 : 0;
-    int* selected_actions[2] = {output.actions, output.actions + 3};
-    legalizeJoint(input, selected_actions, lengths, output.order);
+    for (int step = 0; step < S - best.k; ++step) {
+        output.actions[best.k + step] = routes[1][best.target_index[1]].actions[step];
+    }
+    for (int unit = 0; unit < 2; ++unit) {
+        const Target& target = targets[best.target_index[unit]];
+        runtime.last_target[unit] = target.type == TargetType::Hold ? -1 : target.cell;
+    }
     return output;
 }
 #endif
 
 }  // namespace
+
+#ifdef GOLDRUSH_TESTING
+#if defined(__GNUC__)
+#define GOLDRUSH_TEST_EXPORT __attribute__((visibility("default")))
+#else
+#define GOLDRUSH_TEST_EXPORT __declspec(dllexport)
+#endif
+extern "C" GOLDRUSH_TEST_EXPORT int goldrushTestMapId() {
+    return runtime.map_id;
+}
+#endif
 
 #if defined(__GNUC__)
 #define GOLDRUSH_EXPORT __attribute__((visibility("default")))

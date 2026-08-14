@@ -1,0 +1,12 @@
+# Local package and Python caches
+.npm-cache/
+**/__pycache__/
+*.py[cod]
+
+# Local test and controller binaries
+*.dll
+*.exe
+C++-rule/.tmp-*
+C++-rule/test-balanced
+C++-rule/test-fast
+

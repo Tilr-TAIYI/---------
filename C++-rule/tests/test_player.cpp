@@ -10,7 +10,20 @@
 #include <random>
 #include <vector>
 
+#ifdef GOLDRUSH_TESTING
+extern "C" int goldrushTestMapId();
+#endif
+
 namespace {
+
+constexpr const char* TEMPLATE_ONE[GRID_SIZE] = {
+    "00010000000001000", "00000000000000000", "01100000000000110",
+    "10010000000001001", "00001000000010000", "00000100000100000",
+    "00010000000001000", "00000001010000000", "00001010001010000",
+    "00000001010000000", "00010000000001000", "00000100000100000",
+    "00001000000010000", "10010000000001001", "01100000000000110",
+    "00000000000000000", "00010000000001000",
+};
 
 GameInput baseInput(int round) {
     GameInput input{};
@@ -56,6 +69,30 @@ struct Execution {
     int gold_collected;
 };
 
+#ifdef STRATEGY_FAST
+int fast_behavior_failures = 0;
+
+void expectFast(bool condition, const char* name) {
+    if (condition) return;
+    ++fast_behavior_failures;
+    std::cerr << "FAST RED: " << name << '\n';
+}
+
+void fillGrid(GameInput& input, int value) {
+    for (int row = 0; row < GRID_SIZE; ++row) {
+        for (int col = 0; col < GRID_SIZE; ++col) input.grid[row][col] = value;
+    }
+}
+
+int nonStayCount(const GameOutput& output, int unit) {
+    int begin = unit == 0 ? 0 : output.k;
+    int end = unit == 0 ? output.k : S;
+    int count = 0;
+    for (int index = begin; index < end; ++index) count += output.actions[index] != 4;
+    return count;
+}
+#endif
+
 // The rules execute one unit's allocated moves in order; an illegal move is skipped.
 Execution executeOfficially(const GameInput& input, const GameOutput& output) {
     Execution execution{{input.my_units[0], input.my_units[1]}, 0, 0};
@@ -96,21 +133,221 @@ Execution executeOfficially(const GameInput& input, const GameOutput& output) {
 }
 
 void copyTemplateOneExcept(GameInput& input, Position hidden) {
-    constexpr const char* rows[GRID_SIZE] = {
-        "00010000000001000", "00000000000000000", "01100000000000110",
-        "10010000000001001", "00001000000010000", "00000100000100000",
-        "00010000000001000", "00000001010000000", "00001010001010000",
-        "00000001010000000", "00010000000001000", "00000100000100000",
-        "00001000000010000", "10010000000001001", "01100000000000110",
-        "00000000000000000", "00010000000001000",
-    };
     for (int row = 0; row < GRID_SIZE; ++row) {
         for (int col = 0; col < GRID_SIZE; ++col) {
-            input.grid[row][col] = rows[row][col] == '1' ? -1 : 0;
+            input.grid[row][col] = TEMPLATE_ONE[row][col] == '1' ? -1 : 0;
         }
     }
     input.grid[hidden.row][hidden.col] = -5;
 }
+
+#ifdef STRATEGY_FAST
+void testFastGivesFiveStepsToOnlyProfitableUnit() {
+    auto input = baseInput(0);
+    input.my_units[0] = {0, 0};
+    input.my_units[1] = {8, 2};
+    input.grid[0][0] = 0;
+    input.grid[0][1] = -1;
+    input.grid[1][0] = -1;
+    for (int col = 2; col <= 7; ++col) input.grid[8][col] = 0;
+    input.grid[8][7] = 1000;
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    expectFast(output.k == 0, "trapped unit yields all six allocated steps");
+    expectFast(nonStayCount(output, 1) >= 5,
+               "profitable peer receives at least five real moves");
+    expectFast(execution.rejected_moves == 0,
+               "trapped-unit allocation is legal as generated");
+}
+
+void testFastJointPlanHasNoPostSelectionCollisionStay() {
+    auto input = baseInput(0);
+    fillGrid(input, 0);
+    input.my_units[0] = {8, 6};
+    input.my_units[1] = {8, 8};
+    input.grid[8][7] = 1000;
+    input.grid[6][8] = 300;
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    expectFast(execution.rejected_moves == 0,
+               "crossing routes contain no rejected teammate move");
+    expectFast(nonStayCount(output, 0) != 0 && nonStayCount(output, 1) != 0,
+               "safe crossing plan does not repair a whole slice to STAY");
+}
+
+void testFastEscapesEmptyMapTwoCycle() {
+    Position positions[2] = {{7, 6}, {9, 10}};
+    Position endpoints[2][10]{};
+    int aba_streak[2] = {0, 0};
+    bool escaped = true;
+
+    for (int round = 0; round < 10; ++round) {
+        auto input = baseInput(round);
+        input.my_units[0] = positions[0];
+        input.my_units[1] = positions[1];
+        reveal(input, positions[0], 2);
+        reveal(input, positions[1], 2);
+        GameOutput output = moveDecision(&input);
+        Execution execution = executeOfficially(input, output);
+        escaped = escaped && execution.rejected_moves == 0;
+        for (int unit = 0; unit < 2; ++unit) {
+            endpoints[unit][round] = execution.final_positions[unit];
+            if (round >= 2 && samePosition(endpoints[unit][round], endpoints[unit][round - 2])) {
+                ++aba_streak[unit];
+            } else {
+                aba_streak[unit] = 0;
+            }
+            escaped = escaped && aba_streak[unit] <= 2;
+            positions[unit] = execution.final_positions[unit];
+        }
+    }
+    expectFast(escaped, "empty frontier does not sustain a no-gain A-B-A cycle");
+}
+
+void testFastWaitsInsteadOfTakingOnlyDangerousExit() {
+    auto input = baseInput(0);
+    input.my_units[0] = {0, 0};
+    input.my_units[1] = {8, 2};
+    input.my_units_gold[0] = 2000;
+    input.grid[0][0] = 0;
+    input.grid[0][1] = -3;
+    input.grid[1][0] = -1;
+    for (int col = 2; col <= 7; ++col) input.grid[8][col] = 0;
+    input.grid[8][7] = 1000;
+    input.num_visible_npcs = 3;
+    for (int index = 0; index < 3; ++index) {
+        input.visible_npcs[index].id = -(index + 1);
+        input.visible_npcs[index].pos = {0, 1};
+    }
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    expectFast(output.k == 0 && nonStayCount(output, 1) >= 5,
+               "high-carry unit waits while safe peer gets the route");
+    expectFast(samePosition(execution.final_positions[0], input.my_units[0]),
+               "high-carry unit does not use its bomb and NPC exit");
+}
+
+void testFastSplitsTwoGoldTargets() {
+    auto input = baseInput(0);
+    fillGrid(input, -1);
+    input.my_units[0] = {8, 2};
+    input.my_units[1] = {8, 14};
+    for (int col = 2; col <= 5; ++col) input.grid[8][col] = 0;
+    for (int col = 11; col <= 14; ++col) input.grid[8][col] = 0;
+    input.grid[8][5] = 1000;
+    input.grid[8][11] = 800;
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    expectFast(execution.rejected_moves == 0,
+               "separated gold routes are legal");
+    expectFast(samePosition(execution.final_positions[0], {8, 5})
+                   && samePosition(execution.final_positions[1], {8, 11}),
+               "separated gold targets are assigned to different units");
+    expectFast(execution.gold_collected == 1170,
+               "shared residual simulator collects each separated target once");
+}
+
+void testFastUsesVacatedCellOrder() {
+    auto input = baseInput(0);
+    fillGrid(input, -1);
+    input.my_units[0] = {8, 8};
+    input.my_units[1] = {8, 7};
+    for (int col = 7; col <= 10; ++col) input.grid[8][col] = 0;
+    input.grid[8][8] = 1000;
+    input.grid[8][10] = 1000;
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    int unit1_first = output.k < S ? output.actions[output.k] : 4;
+    expectFast(output.order == 0 && unit1_first == 3,
+               "vacating unit executes before follower enters its old cell");
+    expectFast(execution.rejected_moves == 0
+                   && samePosition(execution.final_positions[1], {8, 8}),
+               "vacated-cell entry executes without rejection");
+}
+
+void testFastAllowsProfitableGoldReentry() {
+    auto input = baseInput(0);
+    fillGrid(input, -1);
+    input.my_units[0] = {8, 7};
+    input.my_units[1] = {0, 0};
+    input.grid[8][7] = 0;
+    input.grid[8][8] = 100;
+    input.grid[0][0] = 0;
+
+    GameOutput output = moveDecision(&input);
+    Execution execution = executeOfficially(input, output);
+    expectFast(execution.rejected_moves == 0,
+               "two-cell re-entry route is legal");
+    expectFast(execution.gold_collected >= 88,
+               "profitable re-entry collects at least literal 65 plus 23");
+}
+
+void testFastBehaviorGates() {
+    fast_behavior_failures = 0;
+    testFastGivesFiveStepsToOnlyProfitableUnit();
+    testFastJointPlanHasNoPostSelectionCollisionStay();
+    testFastEscapesEmptyMapTwoCycle();
+    testFastWaitsInsteadOfTakingOnlyDangerousExit();
+    testFastSplitsTwoGoldTargets();
+    testFastUsesVacatedCellOrder();
+    testFastAllowsProfitableGoldReentry();
+    assert(fast_behavior_failures == 0);
+}
+#endif
+
+#ifdef GOLDRUSH_TESTING
+void testCumulativeMapRecognitionAndReset() {
+    for (int round = 0; round < GRID_SIZE; ++round) {
+        auto input = baseInput(round);
+        input.my_units[0] = {0, 0};
+        input.my_units[1] = {0, 1};
+        for (int row = 0; row <= 2; ++row) {
+            for (int col = 0; col <= 3; ++col) {
+                input.grid[row][col] = TEMPLATE_ONE[row][col] == '1' ? -1 : 0;
+            }
+        }
+        for (int col = 0; col < GRID_SIZE; ++col) {
+            input.grid[round][col] = TEMPLATE_ONE[round][col] == '1' ? -1 : 0;
+        }
+        checkOutput(moveDecision(&input));
+        assert(goldrushTestMapId() == (round == GRID_SIZE - 1 ? 1 : 0));
+    }
+
+    auto partial_reset = baseInput(0);
+    partial_reset.my_units[0] = {0, 0};
+    partial_reset.my_units[1] = {0, 1};
+    for (int col = 0; col < GRID_SIZE; ++col) {
+        partial_reset.grid[0][col] = TEMPLATE_ONE[0][col] == '1' ? -1 : 0;
+    }
+    checkOutput(moveDecision(&partial_reset));
+    assert(goldrushTestMapId() == 0);
+
+    for (int row = 0; row < GRID_SIZE; ++row) {
+        auto input = baseInput(20 + row);
+        input.my_units[0] = {0, 0};
+        input.my_units[1] = {0, 1};
+        for (int col = 0; col < GRID_SIZE; ++col) {
+            input.grid[row][col] = TEMPLATE_ONE[row][col] == '1' ? -1 : 0;
+        }
+        checkOutput(moveDecision(&input));
+    }
+    assert(goldrushTestMapId() == 1);
+
+    auto positive_round_rollback = baseInput(7);
+    positive_round_rollback.my_units[0] = {0, 0};
+    positive_round_rollback.my_units[1] = {0, 1};
+    for (int col = 0; col < GRID_SIZE; ++col) {
+        positive_round_rollback.grid[0][col] = TEMPLATE_ONE[0][col] == '1' ? -1 : 0;
+    }
+    checkOutput(moveDecision(&positive_round_rollback));
+    assert(goldrushTestMapId() == 0);
+}
+#endif
 
 void regressionCases() {
     // A template must not turn a fogged cell into a wall: (0,3) is passable on this unseen map.
@@ -228,7 +465,7 @@ void edgeCases() {
 #ifndef STRATEGY_FAST
     assert(concentrated_output.k >= 4);
 #else
-    assert(concentrated_output.k == 3 && concentrated_output.vp == 0);
+    assert(concentrated_output.vp == 0);
 #endif
 
     auto trapped = baseInput(1);
@@ -324,6 +561,12 @@ void benchmark() {
 }  // namespace
 
 int main() {
+#ifdef GOLDRUSH_TESTING
+    testCumulativeMapRecognitionAndReset();
+#endif
+#ifdef STRATEGY_FAST
+    testFastBehaviorGates();
+#endif
     edgeCases();
     fuzz();
     benchmark();

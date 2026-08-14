@@ -23,10 +23,10 @@ player.so: player-balanced.so
 	cp player-balanced.so player.so
 
 test-balanced: tests/test_player.cpp player.cpp game_api.h
-	$(CXX) $(CPPFLAGS) $(filter-out -DNDEBUG,$(CXXFLAGS)) -I. -o $@ tests/test_player.cpp player.cpp
+	$(CXX) $(CPPFLAGS) $(filter-out -DNDEBUG,$(CXXFLAGS)) -DGOLDRUSH_TESTING=1 -I. -o $@ tests/test_player.cpp player.cpp
 
 test-fast: tests/test_player.cpp player.cpp game_api.h
-	$(CXX) $(CPPFLAGS) $(filter-out -DNDEBUG,$(CXXFLAGS)) -DSTRATEGY_FAST=1 -I. -o $@ tests/test_player.cpp player.cpp
+	$(CXX) $(CPPFLAGS) $(filter-out -DNDEBUG,$(CXXFLAGS)) -DGOLDRUSH_TESTING=1 -DSTRATEGY_FAST=1 -I. -o $@ tests/test_player.cpp player.cpp
 
 test: test-balanced test-fast
 	./test-balanced

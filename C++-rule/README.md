@@ -1,32 +1,43 @@
-# GoldRush v0.1 C++ strategies
+# GoldRush C++ strategies
 
-`player.cpp` builds two deterministic, allocation-free strategies against the official
-`game_api.h` ABI:
+`player.cpp` is the canonical C++17 strategy source. It builds deterministic,
+fixed-capacity balanced and fast variants against the official `game_api.h` ABI.
 
-- `make player-balanced.so`: bounded path enumeration, joint step allocation and risk/reward scoring.
-- `make player-fast.so`: fixed 3+3 allocation and constant-size greedy scoring.
-- `make player.so`: copy the selected balanced build to the submission filename.
-- `make test`: run legality, reset, edge-case, 500-round fuzz and 100,000-call benchmarks.
+## Current state
 
-The checked-in `player-balanced.so` and `player-fast.so` were rebuilt from the current
-source with GCC 13 on Linux x86-64. `player.so` is the byte-identical balanced build and
-is the provisional offline submission candidate; online A/B testing has not yet selected
-a final winner.
+The source contains the frozen v0.2 fast joint planner and the existing balanced strategy.
+The user owns website and competition-server validation; the v0.2 candidate has only local
+build and test evidence.
 
-| File | Bytes | SHA-256 |
-|---|---:|---|
-| `player-balanced.so` | 32,680 | `f2e23f1f00156958beb82870d92d1c9016ff96209bfd084fb259ef56a63a7389` |
-| `player-fast.so` | 20,192 | `f2bcc759d8c333b7c03858afeec3f107c9bc45ebc300488cba635c23262c3f8f` |
-| `player.so` | 32,680 | `f2e23f1f00156958beb82870d92d1c9016ff96209bfd084fb259ef56a63a7389` |
+| Artifact | Status | SHA-256 |
+|---|---|---|
+| `releases/v0.2/player-fast.so` | Frozen v0.2 fast candidate | `c6cd773cd3eb664d5b8dfd60be6b7df27f4c039f6bf0274a7d259d2334cb060e` |
+| `player-balanced.so` | v0.1 balanced | `f2e23f1f00156958beb82870d92d1c9016ff96209bfd084fb259ef56a63a7389` |
+| `player-fast.so` | v0.1 fast | `f2bcc759d8c333b7c03858afeec3f107c9bc45ebc300488cba635c23262c3f8f` |
+| `player.so` | v0.1 balanced; not the recommended online candidate | `f2e23f1f00156958beb82870d92d1c9016ff96209bfd084fb259ef56a63a7389` |
 
-For version retention, completed historical versions keep only their submission `.so`.
-DLLs, EXEs, test executables, and duplicate source snapshots are disposable build outputs;
-the active development version keeps the canonical source, ABI header, Makefile, and tests.
+Balanced v0.2 has not started. Do not replace `player.so` until official self-baseline
+evidence selects a strategy.
 
-The strategy remembers only fixed-capacity state. Known-map masks may improve distance
-scoring after visible observations identify one template, but unseen-cell legality always
-uses only observed terrain and treats fog as explorable. Both variants jointly simulate the
-selected execution order and replace colliding steps with `stay` while continuing later
-steps from the actual position. Balanced joint scoring also consumes one shared decreasing
-gold balance when both units enter the same cell. No network access, file I/O, random
-number generator, threads, exceptions or heap allocation occurs in `moveDecision`.
+## Build and test
+
+Run these commands from `C++-rule/` in a Linux x86-64 environment:
+
+```sh
+make all
+make balanced
+make fast
+make test
+make clean
+```
+
+`make test` runs behavioral, reset, fuzz, and 100,000-call benchmark coverage for both
+variants. Submission artifacts must be ELF64 x86-64, smaller than 16 MB, and export only
+`moveDecision`.
+
+## Release hygiene
+
+Completed historical releases contain only submission `.so` files. DLLs, EXEs, test
+executables, package caches, and duplicate source snapshots are disposable local outputs.
+Keep the active canonical `player.cpp`, `game_api.h`, Makefile, and test sources together in
+this directory.
